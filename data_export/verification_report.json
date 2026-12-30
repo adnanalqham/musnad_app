@@ -1,0 +1,276 @@
+{
+  "verified_at": "2026-12-28T21:59:20.464875+00:00",
+  "sqlite_path": "assets/database/musnad.db",
+  "sqlite_bytes": 712704,
+  "sqlite_kb": 696.0,
+  "all_counts_match": true,
+  "count_comparisons": [
+    {
+      "source_table": "users",
+      "sqlite_table": "authors_public",
+      "source_count": 4,
+      "extracted_count": 4,
+      "sqlite_count": 4,
+      "match": true
+    },
+    {
+      "source_table": "media_assets",
+      "sqlite_table": "media_assets",
+      "source_count": 26,
+      "extracted_count": 26,
+      "sqlite_count": 26,
+      "match": true
+    },
+    {
+      "source_table": "categories",
+      "sqlite_table": "categories",
+      "source_count": 17,
+      "extracted_count": 17,
+      "sqlite_count": 17,
+      "match": true
+    },
+    {
+      "source_table": "tags",
+      "sqlite_table": "tags",
+      "source_count": 8,
+      "extracted_count": 8,
+      "sqlite_count": 8,
+      "match": true
+    },
+    {
+      "source_table": "sources",
+      "sqlite_table": "sources",
+      "source_count": 8,
+      "extracted_count": 8,
+      "sqlite_count": 8,
+      "match": true
+    },
+    {
+      "source_table": "source_citations",
+      "sqlite_table": "source_citations",
+      "source_count": 43,
+      "extracted_count": 43,
+      "sqlite_count": 43,
+      "match": true
+    },
+    {
+      "source_table": "civilizations",
+      "sqlite_table": "civilizations",
+      "source_count": 6,
+      "extracted_count": 6,
+      "sqlite_count": 6,
+      "match": true
+    },
+    {
+      "source_table": "civilization_translations",
+      "sqlite_table": "civilization_translations",
+      "source_count": 12,
+      "extracted_count": 12,
+      "sqlite_count": 12,
+      "match": true
+    },
+    {
+      "source_table": "historical_figures",
+      "sqlite_table": "historical_figures",
+      "source_count": 6,
+      "extracted_count": 6,
+      "sqlite_count": 6,
+      "match": true
+    },
+    {
+      "source_table": "historical_sites",
+      "sqlite_table": "historical_sites",
+      "source_count": 10,
+      "extracted_count": 10,
+      "sqlite_count": 10,
+      "match": true
+    },
+    {
+      "source_table": "site_translations",
+      "sqlite_table": "site_translations",
+      "source_count": 20,
+      "extracted_count": 20,
+      "sqlite_count": 20,
+      "match": true
+    },
+    {
+      "source_table": "civilization_site",
+      "sqlite_table": "civilization_site",
+      "source_count": 15,
+      "extracted_count": 15,
+      "sqlite_count": 15,
+      "match": true
+    },
+    {
+      "source_table": "site_media",
+      "sqlite_table": "site_media",
+      "source_count": 12,
+      "extracted_count": 12,
+      "sqlite_count": 12,
+      "match": true
+    },
+    {
+      "source_table": "inscriptions",
+      "sqlite_table": "inscriptions",
+      "source_count": 5,
+      "extracted_count": 5,
+      "sqlite_count": 5,
+      "match": true
+    },
+    {
+      "source_table": "authors",
+      "sqlite_table": "authors",
+      "source_count": 6,
+      "extracted_count": 6,
+      "sqlite_count": 6,
+      "match": true
+    },
+    {
+      "source_table": "publishers",
+      "sqlite_table": "publishers",
+      "source_count": 6,
+      "extracted_count": 6,
+      "sqlite_count": 6,
+      "match": true
+    },
+    {
+      "source_table": "books",
+      "sqlite_table": "books",
+      "source_count": 8,
+      "extracted_count": 8,
+      "sqlite_count": 8,
+      "match": true
+    },
+    {
+      "source_table": "book_author",
+      "sqlite_table": "book_author",
+      "source_count": 8,
+      "extracted_count": 8,
+      "sqlite_count": 8,
+      "match": true
+    },
+    {
+      "source_table": "book_links",
+      "sqlite_table": "book_links",
+      "source_count": 9,
+      "extracted_count": 9,
+      "sqlite_count": 9,
+      "match": true
+    },
+    {
+      "source_table": "articles",
+      "sqlite_table": "articles",
+      "source_count": 6,
+      "extracted_count": 6,
+      "sqlite_count": 6,
+      "match": true
+    },
+    {
+      "source_table": "article_translations",
+      "sqlite_table": "article_translations",
+      "source_count": 12,
+      "extracted_count": 12,
+      "sqlite_count": 12,
+      "match": true
+    },
+    {
+      "source_table": "article_tag",
+      "sqlite_table": "article_tag",
+      "source_count": 12,
+      "extracted_count": 12,
+      "sqlite_count": 12,
+      "match": true
+    },
+    {
+      "source_table": "pages",
+      "sqlite_table": "pages",
+      "source_count": 6,
+      "extracted_count": 6,
+      "sqlite_count": 6,
+      "match": true
+    },
+    {
+      "source_table": "menus",
+      "sqlite_table": "menus",
+      "source_count": 6,
+      "extracted_count": 6,
+      "sqlite_count": 6,
+      "match": true
+    },
+    {
+      "source_table": "settings",
+      "sqlite_table": "settings",
+      "source_count": 7,
+      "extracted_count": 7,
+      "sqlite_count": 7,
+      "match": true
+    },
+    {
+      "source_table": "MusnadAlphabetService::musnad_alphabet",
+      "sqlite_table": "musnad_alphabet",
+      "source_count": 30,
+      "extracted_count": 30,
+      "sqlite_count": 30,
+      "match": true
+    },
+    {
+      "source_table": "MusnadAlphabetService::epigraphy_databases",
+      "sqlite_table": "epigraphy_databases",
+      "source_count": 4,
+      "extracted_count": 4,
+      "sqlite_count": 4,
+      "match": true
+    }
+  ],
+  "fk_violations": [],
+  "broken_citations": [],
+  "duplicate_checks": {
+    "civilizations.slug": 0,
+    "historical_sites.slug": 0,
+    "articles.slug": 0,
+    "books.slug": 0,
+    "inscriptions.code": 0,
+    "inscriptions.slug": 0,
+    "historical_figures.slug": 0,
+    "media_assets.uuid": 0,
+    "sources.slug": 0,
+    "categories.slug": 0,
+    "tags.slug": 0,
+    "pages.slug": 0
+  },
+  "total_duplicates": 0,
+  "arabic_issues": [],
+  "musnad_glyph_issues": [],
+  "inscriptions_with_musnad": 5,
+  "missing_sqlite_assets": [],
+  "draft_translations": [
+    {
+      "table": "article_translations",
+      "record_id": 6,
+      "locale": "en",
+      "status": "draft"
+    }
+  ],
+  "flagged_book_links": [
+    {
+      "id": 5,
+      "book_id": 3,
+      "entity": "WorldCat Library Catalog",
+      "url": "https://search.worldcat.org/search?q=Mohammed+Bafaqih+Yemen"
+    }
+  ],
+  "search_index_count": 67,
+  "search_by_type": {
+    "article": 6,
+    "artifact": 26,
+    "book": 8,
+    "civilization": 6,
+    "figure": 6,
+    "inscription": 5,
+    "site": 10
+  },
+  "ai_generated_media_count": 0,
+  "documentary_media_count": 26,
+  "sources_count": 8,
+  "citations_count": 43
+}

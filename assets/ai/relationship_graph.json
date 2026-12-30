@@ -1,0 +1,966 @@
+{
+  "civilization:1": [
+    {
+      "target": "site:1",
+      "relation": "has_site"
+    },
+    {
+      "target": "site:2",
+      "relation": "has_site"
+    },
+    {
+      "target": "site:3",
+      "relation": "has_site"
+    },
+    {
+      "target": "site:5",
+      "relation": "has_site"
+    },
+    {
+      "target": "site:7",
+      "relation": "has_site"
+    },
+    {
+      "target": "site:10",
+      "relation": "has_site"
+    },
+    {
+      "target": "artifact:11",
+      "relation": "media:hero"
+    },
+    {
+      "target": "figure:1",
+      "relation": "has_figure"
+    },
+    {
+      "target": "figure:3",
+      "relation": "has_figure"
+    },
+    {
+      "target": "inscription:1",
+      "relation": "has_inscription"
+    },
+    {
+      "target": "inscription:2",
+      "relation": "has_inscription"
+    },
+    {
+      "target": "inscription:4",
+      "relation": "has_inscription"
+    },
+    {
+      "target": "inscription:5",
+      "relation": "has_inscription"
+    },
+    {
+      "target": "book:1",
+      "relation": "has_book"
+    },
+    {
+      "target": "book:2",
+      "relation": "has_book"
+    },
+    {
+      "target": "book:3",
+      "relation": "has_book"
+    },
+    {
+      "target": "book:4",
+      "relation": "has_book"
+    },
+    {
+      "target": "book:6",
+      "relation": "has_book"
+    },
+    {
+      "target": "article:1",
+      "relation": "has_article"
+    },
+    {
+      "target": "article:2",
+      "relation": "has_article"
+    },
+    {
+      "target": "article:5",
+      "relation": "has_article"
+    }
+  ],
+  "site:1": [
+    {
+      "target": "civilization:1",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "artifact:1",
+      "relation": "media:hero"
+    },
+    {
+      "target": "artifact:2",
+      "relation": "media:gallery"
+    },
+    {
+      "target": "artifact:3",
+      "relation": "media:gallery"
+    },
+    {
+      "target": "inscription:2",
+      "relation": "has_inscription"
+    },
+    {
+      "target": "inscription:4",
+      "relation": "has_inscription"
+    },
+    {
+      "target": "inscription:5",
+      "relation": "has_inscription"
+    },
+    {
+      "target": "article:1",
+      "relation": "has_article"
+    },
+    {
+      "target": "article:2",
+      "relation": "has_article"
+    },
+    {
+      "target": "article:5",
+      "relation": "has_article"
+    }
+  ],
+  "site:2": [
+    {
+      "target": "civilization:1",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "artifact:14",
+      "relation": "media:hero"
+    },
+    {
+      "target": "artifact:2",
+      "relation": "media:gallery"
+    },
+    {
+      "target": "inscription:1",
+      "relation": "has_inscription"
+    }
+  ],
+  "site:3": [
+    {
+      "target": "civilization:1",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "civilization:3",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "artifact:3",
+      "relation": "media:hero"
+    }
+  ],
+  "site:5": [
+    {
+      "target": "civilization:1",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "civilization:3",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "artifact:7",
+      "relation": "media:hero"
+    },
+    {
+      "target": "artifact:8",
+      "relation": "media:gallery"
+    }
+  ],
+  "site:7": [
+    {
+      "target": "civilization:1",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "civilization:4",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "artifact:23",
+      "relation": "media:hero"
+    }
+  ],
+  "site:10": [
+    {
+      "target": "civilization:1",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "civilization:3",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "civilization:5",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "artifact:20",
+      "relation": "media:hero"
+    },
+    {
+      "target": "artifact:15",
+      "relation": "media:gallery"
+    },
+    {
+      "target": "artifact:22",
+      "relation": "media:gallery"
+    },
+    {
+      "target": "artifact:21",
+      "relation": "media:gallery"
+    },
+    {
+      "target": "article:4",
+      "relation": "has_article"
+    },
+    {
+      "target": "article:6",
+      "relation": "has_article"
+    }
+  ],
+  "artifact:11": [
+    {
+      "target": "civilization:1",
+      "relation": "depicts:hero"
+    },
+    {
+      "target": "inscription:2",
+      "relation": "depicts:plate"
+    }
+  ],
+  "civilization:2": [
+    {
+      "target": "site:4",
+      "relation": "has_site"
+    },
+    {
+      "target": "site:6",
+      "relation": "has_site"
+    },
+    {
+      "target": "site:9",
+      "relation": "has_site"
+    },
+    {
+      "target": "artifact:6",
+      "relation": "media:hero"
+    },
+    {
+      "target": "book:7",
+      "relation": "has_book"
+    },
+    {
+      "target": "article:3",
+      "relation": "has_article"
+    }
+  ],
+  "site:4": [
+    {
+      "target": "civilization:2",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "artifact:4",
+      "relation": "media:hero"
+    },
+    {
+      "target": "artifact:5",
+      "relation": "media:gallery"
+    },
+    {
+      "target": "artifact:6",
+      "relation": "media:gallery"
+    }
+  ],
+  "site:6": [
+    {
+      "target": "civilization:2",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "artifact:19",
+      "relation": "media:hero"
+    }
+  ],
+  "site:9": [
+    {
+      "target": "civilization:2",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "artifact:9",
+      "relation": "media:hero"
+    },
+    {
+      "target": "artifact:10",
+      "relation": "media:gallery"
+    },
+    {
+      "target": "article:3",
+      "relation": "has_article"
+    }
+  ],
+  "artifact:6": [
+    {
+      "target": "civilization:2",
+      "relation": "depicts:hero"
+    },
+    {
+      "target": "site:4",
+      "relation": "depicts:gallery"
+    }
+  ],
+  "civilization:3": [
+    {
+      "target": "site:3",
+      "relation": "has_site"
+    },
+    {
+      "target": "site:5",
+      "relation": "has_site"
+    },
+    {
+      "target": "site:8",
+      "relation": "has_site"
+    },
+    {
+      "target": "site:10",
+      "relation": "has_site"
+    },
+    {
+      "target": "artifact:18",
+      "relation": "media:hero"
+    },
+    {
+      "target": "figure:2",
+      "relation": "has_figure"
+    },
+    {
+      "target": "figure:4",
+      "relation": "has_figure"
+    },
+    {
+      "target": "figure:5",
+      "relation": "has_figure"
+    },
+    {
+      "target": "book:5",
+      "relation": "has_book"
+    },
+    {
+      "target": "book:8",
+      "relation": "has_book"
+    },
+    {
+      "target": "article:6",
+      "relation": "has_article"
+    }
+  ],
+  "site:8": [
+    {
+      "target": "civilization:3",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "artifact:17",
+      "relation": "media:hero"
+    },
+    {
+      "target": "artifact:18",
+      "relation": "media:gallery"
+    },
+    {
+      "target": "artifact:24",
+      "relation": "media:gallery"
+    },
+    {
+      "target": "inscription:3",
+      "relation": "has_inscription"
+    }
+  ],
+  "artifact:18": [
+    {
+      "target": "civilization:3",
+      "relation": "depicts:hero"
+    },
+    {
+      "target": "site:8",
+      "relation": "depicts:gallery"
+    },
+    {
+      "target": "figure:4",
+      "relation": "depicts:portrait_or_artifact"
+    },
+    {
+      "target": "inscription:5",
+      "relation": "depicts:plate"
+    }
+  ],
+  "civilization:4": [
+    {
+      "target": "site:7",
+      "relation": "has_site"
+    },
+    {
+      "target": "artifact:15",
+      "relation": "media:hero"
+    }
+  ],
+  "artifact:15": [
+    {
+      "target": "civilization:4",
+      "relation": "depicts:hero"
+    },
+    {
+      "target": "site:10",
+      "relation": "depicts:gallery"
+    },
+    {
+      "target": "book:4",
+      "relation": "depicts:cover_reference"
+    },
+    {
+      "target": "article:4",
+      "relation": "depicts:hero"
+    }
+  ],
+  "civilization:5": [
+    {
+      "target": "site:10",
+      "relation": "has_site"
+    },
+    {
+      "target": "artifact:26",
+      "relation": "media:hero"
+    },
+    {
+      "target": "figure:6",
+      "relation": "has_figure"
+    },
+    {
+      "target": "inscription:3",
+      "relation": "has_inscription"
+    },
+    {
+      "target": "article:4",
+      "relation": "has_article"
+    }
+  ],
+  "artifact:26": [
+    {
+      "target": "civilization:5",
+      "relation": "depicts:hero"
+    },
+    {
+      "target": "figure:6",
+      "relation": "depicts:portrait_or_artifact"
+    }
+  ],
+  "civilization:6": [
+    {
+      "target": "artifact:16",
+      "relation": "media:hero"
+    }
+  ],
+  "artifact:16": [
+    {
+      "target": "civilization:6",
+      "relation": "depicts:hero"
+    },
+    {
+      "target": "figure:1",
+      "relation": "depicts:portrait_or_artifact"
+    }
+  ],
+  "artifact:1": [
+    {
+      "target": "site:1",
+      "relation": "depicts:hero"
+    },
+    {
+      "target": "figure:3",
+      "relation": "depicts:portrait_or_artifact"
+    },
+    {
+      "target": "book:2",
+      "relation": "depicts:cover_reference"
+    }
+  ],
+  "artifact:2": [
+    {
+      "target": "site:1",
+      "relation": "depicts:gallery"
+    },
+    {
+      "target": "site:2",
+      "relation": "depicts:gallery"
+    },
+    {
+      "target": "book:6",
+      "relation": "depicts:cover_reference"
+    },
+    {
+      "target": "article:1",
+      "relation": "depicts:hero"
+    }
+  ],
+  "artifact:3": [
+    {
+      "target": "site:1",
+      "relation": "depicts:gallery"
+    },
+    {
+      "target": "site:3",
+      "relation": "depicts:hero"
+    }
+  ],
+  "artifact:14": [
+    {
+      "target": "site:2",
+      "relation": "depicts:hero"
+    },
+    {
+      "target": "inscription:1",
+      "relation": "depicts:plate"
+    },
+    {
+      "target": "book:1",
+      "relation": "depicts:cover_reference"
+    }
+  ],
+  "artifact:4": [
+    {
+      "target": "site:4",
+      "relation": "depicts:hero"
+    },
+    {
+      "target": "book:7",
+      "relation": "depicts:cover_reference"
+    }
+  ],
+  "artifact:5": [
+    {
+      "target": "site:4",
+      "relation": "depicts:gallery"
+    }
+  ],
+  "artifact:7": [
+    {
+      "target": "site:5",
+      "relation": "depicts:hero"
+    },
+    {
+      "target": "book:5",
+      "relation": "depicts:cover_reference"
+    }
+  ],
+  "artifact:8": [
+    {
+      "target": "site:5",
+      "relation": "depicts:gallery"
+    }
+  ],
+  "artifact:19": [
+    {
+      "target": "site:6",
+      "relation": "depicts:hero"
+    }
+  ],
+  "artifact:23": [
+    {
+      "target": "site:7",
+      "relation": "depicts:hero"
+    },
+    {
+      "target": "inscription:3",
+      "relation": "depicts:plate"
+    }
+  ],
+  "artifact:17": [
+    {
+      "target": "site:8",
+      "relation": "depicts:hero"
+    },
+    {
+      "target": "figure:2",
+      "relation": "depicts:portrait_or_artifact"
+    },
+    {
+      "target": "book:8",
+      "relation": "depicts:cover_reference"
+    }
+  ],
+  "artifact:24": [
+    {
+      "target": "site:8",
+      "relation": "depicts:gallery"
+    }
+  ],
+  "artifact:9": [
+    {
+      "target": "site:9",
+      "relation": "depicts:hero"
+    }
+  ],
+  "artifact:10": [
+    {
+      "target": "site:9",
+      "relation": "depicts:gallery"
+    },
+    {
+      "target": "article:3",
+      "relation": "depicts:hero"
+    }
+  ],
+  "artifact:20": [
+    {
+      "target": "site:10",
+      "relation": "depicts:hero"
+    },
+    {
+      "target": "figure:5",
+      "relation": "depicts:portrait_or_artifact"
+    },
+    {
+      "target": "article:6",
+      "relation": "depicts:hero"
+    }
+  ],
+  "artifact:22": [
+    {
+      "target": "site:10",
+      "relation": "depicts:gallery"
+    }
+  ],
+  "artifact:21": [
+    {
+      "target": "site:10",
+      "relation": "depicts:gallery"
+    }
+  ],
+  "figure:1": [
+    {
+      "target": "civilization:1",
+      "relation": "ruled_in"
+    },
+    {
+      "target": "artifact:16",
+      "relation": "media:portrait_or_artifact"
+    }
+  ],
+  "figure:2": [
+    {
+      "target": "civilization:3",
+      "relation": "ruled_in"
+    },
+    {
+      "target": "artifact:17",
+      "relation": "media:portrait_or_artifact"
+    }
+  ],
+  "figure:3": [
+    {
+      "target": "civilization:1",
+      "relation": "ruled_in"
+    },
+    {
+      "target": "artifact:1",
+      "relation": "media:portrait_or_artifact"
+    }
+  ],
+  "figure:4": [
+    {
+      "target": "civilization:3",
+      "relation": "ruled_in"
+    },
+    {
+      "target": "artifact:18",
+      "relation": "media:portrait_or_artifact"
+    }
+  ],
+  "figure:5": [
+    {
+      "target": "civilization:3",
+      "relation": "ruled_in"
+    },
+    {
+      "target": "artifact:20",
+      "relation": "media:portrait_or_artifact"
+    }
+  ],
+  "figure:6": [
+    {
+      "target": "civilization:5",
+      "relation": "ruled_in"
+    },
+    {
+      "target": "artifact:26",
+      "relation": "media:portrait_or_artifact"
+    }
+  ],
+  "inscription:1": [
+    {
+      "target": "civilization:1",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "site:2",
+      "relation": "found_or_linked_to_site"
+    },
+    {
+      "target": "artifact:14",
+      "relation": "media:plate"
+    }
+  ],
+  "inscription:2": [
+    {
+      "target": "civilization:1",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "site:1",
+      "relation": "found_or_linked_to_site"
+    },
+    {
+      "target": "artifact:11",
+      "relation": "media:plate"
+    }
+  ],
+  "inscription:3": [
+    {
+      "target": "civilization:5",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "site:8",
+      "relation": "found_or_linked_to_site"
+    },
+    {
+      "target": "artifact:23",
+      "relation": "media:plate"
+    }
+  ],
+  "inscription:4": [
+    {
+      "target": "civilization:1",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "site:1",
+      "relation": "found_or_linked_to_site"
+    },
+    {
+      "target": "artifact:12",
+      "relation": "media:plate"
+    }
+  ],
+  "artifact:12": [
+    {
+      "target": "inscription:4",
+      "relation": "depicts:plate"
+    },
+    {
+      "target": "book:3",
+      "relation": "depicts:cover_reference"
+    },
+    {
+      "target": "article:2",
+      "relation": "depicts:hero"
+    }
+  ],
+  "inscription:5": [
+    {
+      "target": "civilization:1",
+      "relation": "belongs_to_civilization"
+    },
+    {
+      "target": "site:1",
+      "relation": "found_or_linked_to_site"
+    },
+    {
+      "target": "artifact:18",
+      "relation": "media:plate"
+    }
+  ],
+  "book:1": [
+    {
+      "target": "civilization:1",
+      "relation": "covers_civilization"
+    },
+    {
+      "target": "artifact:14",
+      "relation": "media:cover_reference"
+    }
+  ],
+  "book:2": [
+    {
+      "target": "civilization:1",
+      "relation": "covers_civilization"
+    },
+    {
+      "target": "artifact:1",
+      "relation": "media:cover_reference"
+    }
+  ],
+  "book:3": [
+    {
+      "target": "civilization:1",
+      "relation": "covers_civilization"
+    },
+    {
+      "target": "artifact:12",
+      "relation": "media:cover_reference"
+    }
+  ],
+  "book:4": [
+    {
+      "target": "civilization:1",
+      "relation": "covers_civilization"
+    },
+    {
+      "target": "artifact:15",
+      "relation": "media:cover_reference"
+    }
+  ],
+  "book:5": [
+    {
+      "target": "civilization:3",
+      "relation": "covers_civilization"
+    },
+    {
+      "target": "artifact:7",
+      "relation": "media:cover_reference"
+    }
+  ],
+  "book:6": [
+    {
+      "target": "civilization:1",
+      "relation": "covers_civilization"
+    },
+    {
+      "target": "artifact:2",
+      "relation": "media:cover_reference"
+    }
+  ],
+  "book:7": [
+    {
+      "target": "civilization:2",
+      "relation": "covers_civilization"
+    },
+    {
+      "target": "artifact:4",
+      "relation": "media:cover_reference"
+    }
+  ],
+  "book:8": [
+    {
+      "target": "civilization:3",
+      "relation": "covers_civilization"
+    },
+    {
+      "target": "artifact:17",
+      "relation": "media:cover_reference"
+    }
+  ],
+  "article:1": [
+    {
+      "target": "civilization:1",
+      "relation": "discusses_civilization"
+    },
+    {
+      "target": "site:1",
+      "relation": "discusses_site"
+    },
+    {
+      "target": "artifact:2",
+      "relation": "media:hero"
+    }
+  ],
+  "article:2": [
+    {
+      "target": "civilization:1",
+      "relation": "discusses_civilization"
+    },
+    {
+      "target": "site:1",
+      "relation": "discusses_site"
+    },
+    {
+      "target": "artifact:12",
+      "relation": "media:hero"
+    }
+  ],
+  "article:3": [
+    {
+      "target": "civilization:2",
+      "relation": "discusses_civilization"
+    },
+    {
+      "target": "site:9",
+      "relation": "discusses_site"
+    },
+    {
+      "target": "artifact:10",
+      "relation": "media:hero"
+    }
+  ],
+  "article:4": [
+    {
+      "target": "civilization:5",
+      "relation": "discusses_civilization"
+    },
+    {
+      "target": "site:10",
+      "relation": "discusses_site"
+    },
+    {
+      "target": "artifact:15",
+      "relation": "media:hero"
+    }
+  ],
+  "article:5": [
+    {
+      "target": "civilization:1",
+      "relation": "discusses_civilization"
+    },
+    {
+      "target": "site:1",
+      "relation": "discusses_site"
+    },
+    {
+      "target": "artifact:13",
+      "relation": "media:hero"
+    }
+  ],
+  "artifact:13": [
+    {
+      "target": "article:5",
+      "relation": "depicts:hero"
+    }
+  ],
+  "article:6": [
+    {
+      "target": "civilization:3",
+      "relation": "discusses_civilization"
+    },
+    {
+      "target": "site:10",
+      "relation": "discusses_site"
+    },
+    {
+      "target": "artifact:20",
+      "relation": "media:hero"
+    }
+  ]
+}

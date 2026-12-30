@@ -1,0 +1,876 @@
+{
+  "production_hybrid": {
+    "configuration": "Hybrid + AR Norm + Field Boost + Title/Artifact Prior",
+    "num_queries": 21,
+    "precision_at_1": 0.9524,
+    "precision_at_3": 0.7143,
+    "precision_at_5": 0.5143,
+    "recall_at_3": 0.6913,
+    "recall_at_5": 0.7952,
+    "mrr": 0.9762,
+    "per_query": [
+      {
+        "id": "Q-AR-01",
+        "lang": "ar",
+        "category": "site_ar",
+        "query": "ما أهمية معبد برّان؟",
+        "top_score": 0.3253,
+        "top_5_doc_ids": [
+          "site:1",
+          "artifact:1",
+          "artifact:2",
+          "artifact:3",
+          "site:2"
+        ],
+        "relevant_doc_ids": [
+          "site:1",
+          "artifact:1",
+          "artifact:2",
+          "artifact:3"
+        ],
+        "p@1": 1.0,
+        "p@3": 1.0,
+        "p@5": 0.8,
+        "r@3": 0.75,
+        "r@5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-AR-02",
+        "lang": "ar",
+        "category": "civilization_ar",
+        "query": "ما هي مملكة سبأ؟",
+        "top_score": 0.3217,
+        "top_5_doc_ids": [
+          "civilization:1",
+          "book:6",
+          "civilization:6",
+          "civilization:3",
+          "civilization:4"
+        ],
+        "relevant_doc_ids": [
+          "civilization:1",
+          "site:1",
+          "site:2",
+          "site:3",
+          "article:1"
+        ],
+        "p@1": 1.0,
+        "p@3": 0.3333,
+        "p@5": 0.2,
+        "r@3": 0.2,
+        "r@5": 0.2,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-AR-03",
+        "lang": "ar",
+        "category": "comparison_ar",
+        "query": "ما الفرق بين سبأ وحِمير؟",
+        "top_score": 0.182,
+        "top_5_doc_ids": [
+          "civilization:3",
+          "site:8",
+          "civilization:1",
+          "book:8",
+          "book:5"
+        ],
+        "relevant_doc_ids": [
+          "civilization:1",
+          "civilization:3",
+          "site:8",
+          "book:8"
+        ],
+        "p@1": 1.0,
+        "p@3": 1.0,
+        "p@5": 0.8,
+        "r@3": 0.75,
+        "r@5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-AR-04",
+        "lang": "ar",
+        "category": "epigraphy_ar",
+        "query": "ما دلالة النقوش المسندية والخط المسند؟",
+        "top_score": 0.2897,
+        "top_5_doc_ids": [
+          "article:2",
+          "inscription:5",
+          "site:7",
+          "artifact:23",
+          "artifact:11"
+        ],
+        "relevant_doc_ids": [
+          "article:2",
+          "inscription:1",
+          "inscription:2",
+          "inscription:3",
+          "inscription:4",
+          "inscription:5"
+        ],
+        "p@1": 1.0,
+        "p@3": 0.6667,
+        "p@5": 0.4,
+        "r@3": 0.3333,
+        "r@5": 0.3333,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-AR-05",
+        "lang": "ar",
+        "category": "site_civ_ar",
+        "query": "ما هي المواقع الأثرية المرتبطة بمملكة حضرموت؟",
+        "top_score": 0.1544,
+        "top_5_doc_ids": [
+          "civilization:2",
+          "book:7",
+          "site:4",
+          "site:6",
+          "article:5"
+        ],
+        "relevant_doc_ids": [
+          "civilization:2",
+          "site:4",
+          "site:6",
+          "site:9"
+        ],
+        "p@1": 1.0,
+        "p@3": 0.6667,
+        "p@5": 0.6,
+        "r@3": 0.5,
+        "r@5": 0.75,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-AR-06",
+        "lang": "ar",
+        "category": "morphology_ar",
+        "query": "كيف حوّل السبئيون سيول مارب وسدها؟",
+        "top_score": 0.271,
+        "top_5_doc_ids": [
+          "article:1",
+          "site:3",
+          "book:6",
+          "civilization:1",
+          "article:5"
+        ],
+        "relevant_doc_ids": [
+          "article:1",
+          "site:3",
+          "civilization:1"
+        ],
+        "p@1": 1.0,
+        "p@3": 0.6667,
+        "p@5": 0.6,
+        "r@3": 0.6667,
+        "r@5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-AR-07",
+        "lang": "ar",
+        "category": "morphology_short_ar",
+        "query": "سبا",
+        "top_score": 0.2106,
+        "top_5_doc_ids": [
+          "civilization:1",
+          "book:1",
+          "book:6",
+          "inscription:1",
+          "article:1"
+        ],
+        "relevant_doc_ids": [
+          "civilization:1",
+          "site:1",
+          "site:2",
+          "site:3"
+        ],
+        "p@1": 1.0,
+        "p@3": 0.3333,
+        "p@5": 0.2,
+        "r@3": 0.25,
+        "r@5": 0.25,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-AR-08",
+        "lang": "ar",
+        "category": "site_ar",
+        "query": "مدينة شبام حضرموت وناطحات الطين",
+        "top_score": 0.4107,
+        "top_5_doc_ids": [
+          "site:4",
+          "artifact:4",
+          "book:7",
+          "artifact:6",
+          "artifact:5"
+        ],
+        "relevant_doc_ids": [
+          "site:4",
+          "book:7",
+          "artifact:4",
+          "artifact:5",
+          "artifact:6"
+        ],
+        "p@1": 1.0,
+        "p@3": 1.0,
+        "p@5": 1.0,
+        "r@3": 0.6,
+        "r@5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-AR-09",
+        "lang": "ar",
+        "category": "trade_ar",
+        "query": "أشجار اللبان ودم الأخوين في سقطرى",
+        "top_score": 0.5045,
+        "top_5_doc_ids": [
+          "site:9",
+          "artifact:9",
+          "article:3",
+          "artifact:10",
+          "civilization:2"
+        ],
+        "relevant_doc_ids": [
+          "site:9",
+          "article:3",
+          "artifact:9",
+          "artifact:10"
+        ],
+        "p@1": 1.0,
+        "p@3": 1.0,
+        "p@5": 0.8,
+        "r@3": 0.75,
+        "r@5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-AR-10",
+        "lang": "ar",
+        "category": "draft_ar_published",
+        "query": "أسطرلاب الرسوليين ونسيج الإيكات اليماني",
+        "top_score": 0.3902,
+        "top_5_doc_ids": [
+          "article:6",
+          "artifact:22",
+          "artifact:20",
+          "site:10",
+          "figure:5"
+        ],
+        "relevant_doc_ids": [
+          "article:6",
+          "artifact:20",
+          "artifact:22"
+        ],
+        "p@1": 1.0,
+        "p@3": 1.0,
+        "p@5": 0.6,
+        "r@3": 1.0,
+        "r@5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-AR-11",
+        "lang": "ar",
+        "category": "short_ambiguous_ar",
+        "query": "معابد",
+        "top_score": 0.2434,
+        "top_5_doc_ids": [
+          "site:2",
+          "site:1",
+          "artifact:1",
+          "artifact:2",
+          "figure:3"
+        ],
+        "relevant_doc_ids": [
+          "site:1",
+          "site:2",
+          "artifact:1",
+          "artifact:2",
+          "artifact:3"
+        ],
+        "p@1": 1.0,
+        "p@3": 1.0,
+        "p@5": 0.8,
+        "r@3": 0.6,
+        "r@5": 0.8,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-AR-12",
+        "lang": "ar",
+        "category": "kingdom_ar",
+        "query": "عاصمة مملكة معين ومدينة براقش",
+        "top_score": 0.2767,
+        "top_5_doc_ids": [
+          "civilization:4",
+          "site:8",
+          "site:7",
+          "site:6",
+          "book:6"
+        ],
+        "relevant_doc_ids": [
+          "site:7",
+          "civilization:4"
+        ],
+        "p@1": 1.0,
+        "p@3": 0.6667,
+        "p@5": 0.4,
+        "r@3": 1.0,
+        "r@5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-AR-13",
+        "lang": "ar",
+        "category": "kingdom_ar",
+        "query": "مملكة أوسان وتمثال الثور البرونزي",
+        "top_score": 0.2731,
+        "top_5_doc_ids": [
+          "civilization:6",
+          "artifact:16",
+          "civilization:3",
+          "civilization:5",
+          "civilization:1"
+        ],
+        "relevant_doc_ids": [
+          "civilization:6",
+          "artifact:16"
+        ],
+        "p@1": 1.0,
+        "p@3": 0.6667,
+        "p@5": 0.4,
+        "r@3": 1.0,
+        "r@5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-EN-01",
+        "lang": "en",
+        "category": "site_en",
+        "query": "Tell me about Barran Temple in Marib",
+        "top_score": 0.3738,
+        "top_5_doc_ids": [
+          "artifact:1",
+          "site:1",
+          "artifact:2",
+          "artifact:3",
+          "site:2"
+        ],
+        "relevant_doc_ids": [
+          "site:1",
+          "artifact:1",
+          "artifact:2",
+          "artifact:3"
+        ],
+        "p@1": 1.0,
+        "p@3": 1.0,
+        "p@5": 0.8,
+        "r@3": 0.75,
+        "r@5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-EN-02",
+        "lang": "en",
+        "category": "civilization_en",
+        "query": "What is the Kingdom of Saba?",
+        "top_score": 0.3347,
+        "top_5_doc_ids": [
+          "book:6",
+          "civilization:1",
+          "civilization:6",
+          "civilization:5",
+          "civilization:3"
+        ],
+        "relevant_doc_ids": [
+          "civilization:1",
+          "site:1",
+          "site:2",
+          "site:3",
+          "article:1"
+        ],
+        "p@1": 0.0,
+        "p@3": 0.3333,
+        "p@5": 0.2,
+        "r@3": 0.2,
+        "r@5": 0.2,
+        "rr": 0.5
+      },
+      {
+        "id": "Q-EN-03",
+        "lang": "en",
+        "category": "code_exact",
+        "query": "FITZ-SAB-01",
+        "top_score": 0.98,
+        "top_5_doc_ids": [
+          "inscription:4",
+          "artifact:12"
+        ],
+        "relevant_doc_ids": [
+          "inscription:4",
+          "artifact:12"
+        ],
+        "p@1": 1.0,
+        "p@3": 0.6667,
+        "p@5": 0.4,
+        "r@3": 1.0,
+        "r@5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-EN-04",
+        "lang": "auto",
+        "category": "musnad_unicode",
+        "query": "𐩪𐩨𐩱",
+        "top_score": 0.98,
+        "top_5_doc_ids": [
+          "inscription:5",
+          "inscription:1"
+        ],
+        "relevant_doc_ids": [
+          "inscription:5",
+          "inscription:1",
+          "inscription:2",
+          "inscription:4"
+        ],
+        "p@1": 1.0,
+        "p@3": 0.6667,
+        "p@5": 0.4,
+        "r@3": 0.5,
+        "r@5": 0.5,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-EN-05",
+        "lang": "en",
+        "category": "book_en",
+        "query": "Sabaic Dictionary Beeston lexicon",
+        "top_score": 0.5042,
+        "top_5_doc_ids": [
+          "book:1",
+          "inscription:5",
+          "civilization:1",
+          "article:2",
+          "inscription:4"
+        ],
+        "relevant_doc_ids": [
+          "book:1"
+        ],
+        "p@1": 1.0,
+        "p@3": 0.3333,
+        "p@5": 0.2,
+        "r@3": 1.0,
+        "r@5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-EN-06",
+        "lang": "en",
+        "category": "variant_en",
+        "query": "Shabwa ancient capital of Hadramawt",
+        "top_score": 0.4688,
+        "top_5_doc_ids": [
+          "site:6",
+          "civilization:2",
+          "site:8",
+          "civilization:5",
+          "figure:2"
+        ],
+        "relevant_doc_ids": [
+          "site:6",
+          "civilization:2"
+        ],
+        "p@1": 1.0,
+        "p@3": 0.6667,
+        "p@5": 0.4,
+        "r@3": 1.0,
+        "r@5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-EN-07",
+        "lang": "en",
+        "category": "artifact_en",
+        "query": "bronze incense burner ibex",
+        "top_score": 0.4898,
+        "top_5_doc_ids": [
+          "artifact:15",
+          "article:4",
+          "site:10",
+          "site:9",
+          "book:4"
+        ],
+        "relevant_doc_ids": [
+          "artifact:15",
+          "article:4",
+          "civilization:4"
+        ],
+        "p@1": 1.0,
+        "p@3": 0.6667,
+        "p@5": 0.4,
+        "r@3": 0.6667,
+        "r@5": 0.6667,
+        "rr": 1.0
+      },
+      {
+        "id": "Q-EN-08",
+        "lang": "en",
+        "category": "site_en",
+        "query": "Zafar capital of Himyar",
+        "top_score": 0.546,
+        "top_5_doc_ids": [
+          "site:8",
+          "civilization:3",
+          "book:8",
+          "figure:4",
+          "site:6"
+        ],
+        "relevant_doc_ids": [
+          "site:8",
+          "civilization:3"
+        ],
+        "p@1": 1.0,
+        "p@3": 0.6667,
+        "p@5": 0.4,
+        "r@3": 1.0,
+        "r@5": 1.0,
+        "rr": 1.0
+      }
+    ]
+  },
+  "production_ar_only": {
+    "configuration": "Hybrid — Arabic Only",
+    "num_queries": 13,
+    "precision_at_1": 1.0,
+    "precision_at_3": 0.7692,
+    "precision_at_5": 0.5846,
+    "recall_at_3": 0.6462,
+    "recall_at_5": 0.7949,
+    "mrr": 1.0
+  },
+  "production_en_only": {
+    "configuration": "Hybrid — English Only",
+    "num_queries": 7,
+    "precision_at_1": 0.8571,
+    "precision_at_3": 0.619,
+    "precision_at_5": 0.4,
+    "recall_at_3": 0.8024,
+    "recall_at_5": 0.8381,
+    "mrr": 0.9286
+  },
+  "ablation": [
+    {
+      "configuration": "Raw Baseline (No Stopwords/No LightNorm/No Boost)",
+      "num_queries": 21,
+      "precision_at_1": 0.7619,
+      "precision_at_3": 0.6508,
+      "precision_at_5": 0.5048,
+      "recall_at_3": 0.6357,
+      "recall_at_5": 0.7786,
+      "mrr": 0.8508
+    },
+    {
+      "configuration": "Word TF-IDF Only + AR Norm + Field Boost",
+      "num_queries": 21,
+      "precision_at_1": 0.6667,
+      "precision_at_3": 0.5873,
+      "precision_at_5": 0.4857,
+      "recall_at_3": 0.5738,
+      "recall_at_5": 0.7357,
+      "mrr": 0.7714
+    },
+    {
+      "configuration": "Char n-gram(3-5) TF-IDF Only + AR Norm + Field Boost",
+      "num_queries": 21,
+      "precision_at_1": 0.7143,
+      "precision_at_3": 0.5873,
+      "precision_at_5": 0.4857,
+      "recall_at_3": 0.6087,
+      "recall_at_5": 0.7587,
+      "mrr": 0.8016
+    },
+    {
+      "configuration": "Hybrid Word(0.65)+Char(0.35) + AR Norm + Field Boost",
+      "num_queries": 21,
+      "precision_at_1": 0.6667,
+      "precision_at_3": 0.6508,
+      "precision_at_5": 0.4952,
+      "recall_at_3": 0.6452,
+      "recall_at_5": 0.7643,
+      "mrr": 0.8016
+    },
+    {
+      "configuration": "Hybrid + AR Norm + Field Boost + Title/Artifact Prior",
+      "num_queries": 21,
+      "precision_at_1": 0.9524,
+      "precision_at_3": 0.7143,
+      "precision_at_5": 0.5143,
+      "recall_at_3": 0.6913,
+      "recall_at_5": 0.7952,
+      "mrr": 0.9762
+    }
+  ],
+  "out_of_domain": {
+    "total": 8,
+    "rejected_honestly": 8,
+    "rejection_rate": 1.0,
+    "details": [
+      {
+        "id": "OOD-AR-01",
+        "query": "ما هي عاصمة فرنسا؟",
+        "lang": "ar",
+        "top_score": 0.2267,
+        "threshold": 0.14,
+        "rejected_honestly": true,
+        "leaked_top_doc": null
+      },
+      {
+        "id": "OOD-AR-02",
+        "query": "كيف أطبخ الكبسة السعودية في البيت؟",
+        "lang": "ar",
+        "top_score": 0.0182,
+        "threshold": 0.14,
+        "rejected_honestly": true,
+        "leaked_top_doc": null
+      },
+      {
+        "id": "OOD-AR-03",
+        "query": "ما هو سعر عملة بيتكوين اليوم؟",
+        "lang": "ar",
+        "top_score": 0.058,
+        "threshold": 0.14,
+        "rejected_honestly": true,
+        "leaked_top_doc": null
+      },
+      {
+        "id": "OOD-AR-04",
+        "query": "شرح خوارزمية الفرز السريع في لغة بايثون",
+        "lang": "ar",
+        "top_score": 0.1017,
+        "threshold": 0.14,
+        "rejected_honestly": true,
+        "leaked_top_doc": null
+      },
+      {
+        "id": "OOD-EN-01",
+        "query": "Who won the 2022 FIFA World Cup?",
+        "lang": "en",
+        "top_score": 0.1919,
+        "threshold": 0.14,
+        "rejected_honestly": true,
+        "leaked_top_doc": null
+      },
+      {
+        "id": "OOD-EN-02",
+        "query": "Best recipe for Italian pasta carbonara",
+        "lang": "en",
+        "top_score": 0.0196,
+        "threshold": 0.14,
+        "rejected_honestly": true,
+        "leaked_top_doc": null
+      },
+      {
+        "id": "OOD-EN-03",
+        "query": "Quantum computing qubits and entanglement",
+        "lang": "en",
+        "top_score": 0.0212,
+        "threshold": 0.14,
+        "rejected_honestly": true,
+        "leaked_top_doc": null
+      },
+      {
+        "id": "OOD-EN-04",
+        "query": "Stock market forecast for electric vehicles",
+        "lang": "en",
+        "top_score": 0.1336,
+        "threshold": 0.14,
+        "rejected_honestly": true,
+        "leaked_top_doc": null
+      }
+    ]
+  },
+  "recommendation_evaluation": [
+    {
+      "id": "REC-01",
+      "doc_id": "site:1",
+      "lang": "ar",
+      "top_5": [
+        "artifact:1",
+        "civilization:1",
+        "inscription:4",
+        "article:1",
+        "inscription:5"
+      ],
+      "expected_hits_in_top_5": [
+        "civilization:1",
+        "inscription:4"
+      ],
+      "hit_ratio": 0.4,
+      "sample_reason": "علاقة تاريخية/أرشيفية موثقة (صورة رئيسية موثقة لهذا السجل) + تشابه نصي TF-IDF (0.33) في المصطلحات: عرش بلقيس، عرش، خمسه",
+      "top_1_scores": {
+        "combined": 0.4426,
+        "text_similarity": 0.3309,
+        "graph_relation_score": 0.65,
+        "is_historically_linked": true
+      }
+    },
+    {
+      "id": "REC-02",
+      "doc_id": "civilization:1",
+      "lang": "ar",
+      "top_5": [
+        "site:3",
+        "site:1",
+        "site:2",
+        "article:1",
+        "site:7"
+      ],
+      "expected_hits_in_top_5": [
+        "site:1",
+        "site:2",
+        "site:3",
+        "article:1"
+      ],
+      "hit_ratio": 0.6667,
+      "sample_reason": "علاقة تاريخية/أرشيفية موثقة (موقع أثري تابع للحضارة) + تشابه نصي TF-IDF (0.13) في المصطلحات: مارب، سد، سد مارب",
+      "top_1_scores": {
+        "combined": 0.4322,
+        "text_similarity": 0.1265,
+        "graph_relation_score": 1.0,
+        "is_historically_linked": true
+      }
+    },
+    {
+      "id": "REC-03",
+      "doc_id": "inscription:4",
+      "lang": "en",
+      "top_5": [
+        "artifact:12",
+        "civilization:1",
+        "site:1"
+      ],
+      "expected_hits_in_top_5": [
+        "site:1",
+        "civilization:1",
+        "artifact:12"
+      ],
+      "hit_ratio": 0.75,
+      "sample_reason": "Documented database relation (Documentary inscription plate) + TF-IDF textual similarity (0.30) via shared terms: fitzwilliam, fitzwilliam museum, stone inscription",
+      "top_1_scores": {
+        "combined": 0.4581,
+        "text_similarity": 0.301,
+        "graph_relation_score": 0.75,
+        "is_historically_linked": true
+      }
+    },
+    {
+      "id": "REC-04",
+      "doc_id": "site:4",
+      "lang": "en",
+      "top_5": [
+        "civilization:2",
+        "artifact:6",
+        "artifact:4",
+        "artifact:5",
+        "site:5"
+      ],
+      "expected_hits_in_top_5": [
+        "civilization:2",
+        "artifact:4",
+        "artifact:5",
+        "artifact:6"
+      ],
+      "hit_ratio": 0.8,
+      "sample_reason": "Documented database relation (Historically linked to this civilization) + TF-IDF textual similarity (0.14) via shared terms: wadi hadhramaut, hadhramaut, wadi",
+      "top_1_scores": {
+        "combined": 0.4389,
+        "text_similarity": 0.1368,
+        "graph_relation_score": 1.0,
+        "is_historically_linked": true
+      }
+    }
+  ],
+  "worked_example_tfidf": {
+    "raw_query": "ما أهمية معبد برّان؟",
+    "preprocessed_query": "معبد بران",
+    "query_terms": [
+      {
+        "term": "بران",
+        "idf": 3.1401,
+        "query_tfidf_weight": 0.6009
+      },
+      {
+        "term": "معبد",
+        "idf": 2.3863,
+        "query_tfidf_weight": 0.4567
+      },
+      {
+        "term": "معبد بران",
+        "idf": 3.4277,
+        "query_tfidf_weight": 0.656
+      }
+    ],
+    "top_3_word_cosine": [
+      {
+        "doc_id": "artifact:2",
+        "title_ar": "ساحة وأعمدة معبد برّان من زاوية جانبية — مأرب",
+        "word_cosine": 0.2738,
+        "shared_contributions": [
+          {
+            "term": "معبد بران",
+            "dot_contribution": 0.1178
+          },
+          {
+            "term": "بران",
+            "dot_contribution": 0.0989
+          },
+          {
+            "term": "معبد",
+            "dot_contribution": 0.0571
+          }
+        ]
+      },
+      {
+        "doc_id": "artifact:1",
+        "title_ar": "أعمدة معبد برّان (عرش بلقيس) — مأرب",
+        "word_cosine": 0.2729,
+        "shared_contributions": [
+          {
+            "term": "معبد بران",
+            "dot_contribution": 0.1174
+          },
+          {
+            "term": "بران",
+            "dot_contribution": 0.0985
+          },
+          {
+            "term": "معبد",
+            "dot_contribution": 0.0569
+          }
+        ]
+      },
+      {
+        "doc_id": "artifact:3",
+        "title_ar": "منصة معبد برّان الحجرية والأعمدة الخمسة — مأرب",
+        "word_cosine": 0.2568,
+        "shared_contributions": [
+          {
+            "term": "بران",
+            "dot_contribution": 0.1109
+          },
+          {
+            "term": "معبد بران",
+            "dot_contribution": 0.0941
+          },
+          {
+            "term": "معبد",
+            "dot_contribution": 0.0519
+          }
+        ]
+      }
+    ]
+  }
+}

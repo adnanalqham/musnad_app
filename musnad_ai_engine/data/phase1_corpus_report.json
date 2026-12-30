@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-28T23:44:16.349745+00:00",
+  "source_sqlite": "assets/database/musnad.db",
+  "laravel_source_modified": false,
+  "total_documents": 67,
+  "documents_by_type": {
+    "article": 6,
+    "artifact": 26,
+    "book": 8,
+    "civilization": 6,
+    "figure": 6,
+    "inscription": 5,
+    "site": 10
+  },
+  "text_stats": {
+    "ar_total_chars": 33423,
+    "ar_total_words": 5251,
+    "en_total_chars": 35355,
+    "en_total_words": 4990
+  },
+  "citations_coverage": {
+    "total_source_records": 8,
+    "total_polymorphic_citations": 43,
+    "docs_with_direct_citations_by_type": {
+      "article": 6,
+      "civilization": 6,
+      "site": 10
+    },
+    "note": "Books carry publisher/ISBN/external_links; Inscriptions carry external_corpus_url & linked civ/site citations; Media assets carry creator/institution/license provenance."
+  },
+  "media_inventory": {
+    "total_documentary_images": 26,
+    "ai_generated_images": 0,
+    "missing_images": [],
+    "total_image_bytes": 2449628,
+    "total_image_mb": 2.336,
+    "standalone_unlinked_plates": [
+      {
+        "media_id": 25,
+        "filename": "met-copper-bull-shell.webp",
+        "title_en": "Standing Bull in Copper Alloy & Shell — The Met (328941)"
+      }
+    ],
+    "institutions": {
+      "Flickr (Openverse Index)": 11,
+      "Flickr (CC0 Museum Photography)": 1,
+      "Fitzwilliam Museum / Flickr": 1,
+      "The Met Open Access": 13
+    }
+  },
+  "musnad_epigraphy": {
+    "alphabet_letters": 29,
+    "word_dividers": 1,
+    "docs_with_musnad_text": [
+      "inscription:1",
+      "inscription:2",
+      "inscription:3",
+      "inscription:4",
+      "inscription:5"
+    ],
+    "epigraphy_databases": 4
+  },
+  "relationship_graph": {
+    "nodes_with_edges": 66,
+    "directed_edges": 208
+  },
+  "documents_with_media": 67,
+  "draft_exclusions": [
+    {
+      "doc_id": "article:6",
+      "locale": "en",
+      "status": "draft",
+      "title": "From Yemeni Ikat to Rasulid Astrolabes (Draft awaiting review)",
+      "reason": "Draft translation excluded from published English retrieval index."
+    }
+  ],
+  "informative_pages_available": [
+    {
+      "slug": "about",
+      "title_ar": "عن منصة مُسند",
+      "title_en": "About MUSNAD"
+    },
+    {
+      "slug": "ancient-yemen",
+      "title_ar": "مدخل إلى تاريخ اليمن القديم",
+      "title_en": "About Ancient Yemen"
+    },
+    {
+      "slug": "methodology",
+      "title_ar": "منهجية التوثيق والتحرير",
+      "title_en": "Documentation & Editorial Methodology"
+    },
+    {
+      "slug": "credits",
+      "title_ar": "حقوق الصور والمحتوى",
+      "title_en": "Image Credits & Licensing"
+    },
+    {
+      "slug": "privacy",
+      "title_ar": "سياسة الخصوصية",
+      "title_en": "Privacy Policy"
+    },
+    {
+      "slug": "terms",
+      "title_ar": "شروط الاستخدام",
+      "title_en": "Terms of Use"
+    }
+  ]
+}

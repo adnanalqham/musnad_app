@@ -1,0 +1,80 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.pyo
+*.swp
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Secrets, credentials, and signing material (NEVER commit)
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+key.properties
+android/key.properties
+google-services.json
+firebase_options.dart
+service-account*.json
+*credentials*.json
+
+# Local machine & IDE files
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+android/local.properties
+android/.gradle/
+android/.kotlin/
+android/captures/
+android/gradlew.bat.bak
+
+# Local AI agent skill cache (not part of the app runtime/source)
+.agents/
+skills-lock.json
+
+# Flutter / Dart / Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+app.*.symbols
+app.*.map.json
+
+# Android build outputs & binaries (publish APKs via GitHub Releases, not Git)
+*.apk
+*.aab
+*.ap_
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Python reference engine virtual environment & caches
+# NOTE: Keep musnad_ai_engine/src/, data/, artifacts/, docs/, tests/ tracked!
+musnad_ai_engine/.venv/
+musnad_ai_engine/venv/
+**/__pycache__/
+.pytest_cache/
+**/.pytest_cache/
+*.egg-info/

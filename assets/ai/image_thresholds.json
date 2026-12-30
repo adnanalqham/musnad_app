@@ -1,0 +1,86 @@
+{
+  "media_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "dtype": "float32_le",
+  "layout": {
+    "mobilenetv2_crop": {
+      "rows": 26,
+      "cols": 1280,
+      "byte_offset": 0,
+      "byte_length": 133120
+    },
+    "mobilenetv2_pad": {
+      "rows": 26,
+      "cols": 1280,
+      "byte_offset": 133120,
+      "byte_length": 133120
+    },
+    "classical": {
+      "rows": 26,
+      "cols": 384,
+      "byte_offset": 266240,
+      "byte_length": 39936
+    }
+  },
+  "thresholds": {
+    "mobilenetv2_crop": {
+      "min": 0.56,
+      "strong": 0.7
+    },
+    "mobilenetv2_pad": {
+      "min": 0.63,
+      "strong": 0.75
+    },
+    "classical": {
+      "min": 0.76,
+      "strong": 0.86
+    }
+  },
+  "models": {
+    "mobilenetv2_pad": {
+      "name": "MobileNetV2-12 (ImageNet-1K pretrained, ONNX penultimate layer '472')",
+      "preprocessing": "aspect-preserving resize + neutral plinth pad (no cropping)",
+      "embedding_dim": 1280,
+      "source": "https://github.com/onnx/models/raw/main/validated/vision/classification/mobilenet/model/mobilenetv2-12.onnx"
+    },
+    "mobilenetv2_crop": {
+      "name": "MobileNetV2-12 (ImageNet-1K pretrained, ONNX penultimate layer '472')",
+      "preprocessing": "standard ImageNet resize(256) + center_crop(224)",
+      "embedding_dim": 1280,
+      "source": "https://github.com/onnx/models/raw/main/validated/vision/classification/mobilenet/model/mobilenetv2-12.onnx"
+    },
+    "classical": {
+      "name": "Classical HSV Color (256-D) + 4x4 Sobel Gradient Orientation Grid (128-D)",
+      "preprocessing": "resize(224x224) + sqrt-normalized HSV + Sobel spatial grid",
+      "embedding_dim": 384,
+      "source": "Local NumPy/Pillow baseline (zero pretrained weights)"
+    }
+  },
+  "disclaimer": "Visual similarity is an experimental technical indicator only, NOT confirmed archaeological identification."
+}

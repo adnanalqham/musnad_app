@@ -1,0 +1,210 @@
+{
+  "description": "Curated bilingual evaluation benchmark grounded strictly in MUSNAD SQLite records (no invented relevance labels).",
+  "created_for": "Phase 2 — Fundamentals of AI Evaluation",
+  "retrieval_queries": [
+    {
+      "id": "Q-AR-01",
+      "category": "site_ar",
+      "lang": "ar",
+      "query": "ما أهمية معبد برّان؟",
+      "relevant_doc_ids": ["site:1", "artifact:1", "artifact:2", "artifact:3"],
+      "primary_doc_id": "site:1"
+    },
+    {
+      "id": "Q-AR-02",
+      "category": "civilization_ar",
+      "lang": "ar",
+      "query": "ما هي مملكة سبأ؟",
+      "relevant_doc_ids": ["civilization:1", "site:1", "site:2", "site:3", "article:1"],
+      "primary_doc_id": "civilization:1"
+    },
+    {
+      "id": "Q-AR-03",
+      "category": "comparison_ar",
+      "lang": "ar",
+      "query": "ما الفرق بين سبأ وحِمير؟",
+      "relevant_doc_ids": ["civilization:1", "civilization:3", "site:8", "book:8"],
+      "primary_doc_id": "civilization:3"
+    },
+    {
+      "id": "Q-AR-04",
+      "category": "epigraphy_ar",
+      "lang": "ar",
+      "query": "ما دلالة النقوش المسندية والخط المسند؟",
+      "relevant_doc_ids": ["article:2", "inscription:1", "inscription:2", "inscription:3", "inscription:4", "inscription:5"],
+      "primary_doc_id": "article:2"
+    },
+    {
+      "id": "Q-AR-05",
+      "category": "site_civ_ar",
+      "lang": "ar",
+      "query": "ما هي المواقع الأثرية المرتبطة بمملكة حضرموت؟",
+      "relevant_doc_ids": ["civilization:2", "site:4", "site:6", "site:9"],
+      "primary_doc_id": "civilization:2"
+    },
+    {
+      "id": "Q-AR-06",
+      "category": "morphology_ar",
+      "lang": "ar",
+      "query": "كيف حوّل السبئيون سيول مارب وسدها؟",
+      "relevant_doc_ids": ["article:1", "site:3", "civilization:1"],
+      "primary_doc_id": "article:1"
+    },
+    {
+      "id": "Q-AR-07",
+      "category": "morphology_short_ar",
+      "lang": "ar",
+      "query": "سبا",
+      "relevant_doc_ids": ["civilization:1", "site:1", "site:2", "site:3"],
+      "primary_doc_id": "civilization:1"
+    },
+    {
+      "id": "Q-AR-08",
+      "category": "site_ar",
+      "lang": "ar",
+      "query": "مدينة شبام حضرموت وناطحات الطين",
+      "relevant_doc_ids": ["site:4", "book:7", "artifact:4", "artifact:5", "artifact:6"],
+      "primary_doc_id": "site:4"
+    },
+    {
+      "id": "Q-AR-09",
+      "category": "trade_ar",
+      "lang": "ar",
+      "query": "أشجار اللبان ودم الأخوين في سقطرى",
+      "relevant_doc_ids": ["site:9", "article:3", "artifact:9", "artifact:10"],
+      "primary_doc_id": "site:9"
+    },
+    {
+      "id": "Q-AR-10",
+      "category": "draft_ar_published",
+      "lang": "ar",
+      "query": "أسطرلاب الرسوليين ونسيج الإيكات اليماني",
+      "relevant_doc_ids": ["article:6", "artifact:20", "artifact:22"],
+      "primary_doc_id": "article:6"
+    },
+    {
+      "id": "Q-AR-11",
+      "category": "short_ambiguous_ar",
+      "lang": "ar",
+      "query": "معابد",
+      "relevant_doc_ids": ["site:1", "site:2", "artifact:1", "artifact:2", "artifact:3"],
+      "primary_doc_id": "site:1"
+    },
+    {
+      "id": "Q-AR-12",
+      "category": "kingdom_ar",
+      "lang": "ar",
+      "query": "عاصمة مملكة معين ومدينة براقش",
+      "relevant_doc_ids": ["site:7", "civilization:4"],
+      "primary_doc_id": "site:7"
+    },
+    {
+      "id": "Q-AR-13",
+      "category": "kingdom_ar",
+      "lang": "ar",
+      "query": "مملكة أوسان وتمثال الثور البرونزي",
+      "relevant_doc_ids": ["civilization:6", "artifact:16"],
+      "primary_doc_id": "civilization:6"
+    },
+    {
+      "id": "Q-EN-01",
+      "category": "site_en",
+      "lang": "en",
+      "query": "Tell me about Barran Temple in Marib",
+      "relevant_doc_ids": ["site:1", "artifact:1", "artifact:2", "artifact:3"],
+      "primary_doc_id": "site:1"
+    },
+    {
+      "id": "Q-EN-02",
+      "category": "civilization_en",
+      "lang": "en",
+      "query": "What is the Kingdom of Saba?",
+      "relevant_doc_ids": ["civilization:1", "site:1", "site:2", "site:3", "article:1"],
+      "primary_doc_id": "civilization:1"
+    },
+    {
+      "id": "Q-EN-03",
+      "category": "code_exact",
+      "lang": "en",
+      "query": "FITZ-SAB-01",
+      "relevant_doc_ids": ["inscription:4", "artifact:12"],
+      "primary_doc_id": "inscription:4"
+    },
+    {
+      "id": "Q-EN-04",
+      "category": "musnad_unicode",
+      "lang": "auto",
+      "query": "𐩪𐩨𐩱",
+      "relevant_doc_ids": ["inscription:5", "inscription:1", "inscription:2", "inscription:4"],
+      "primary_doc_id": "inscription:5"
+    },
+    {
+      "id": "Q-EN-05",
+      "category": "book_en",
+      "lang": "en",
+      "query": "Sabaic Dictionary Beeston lexicon",
+      "relevant_doc_ids": ["book:1"],
+      "primary_doc_id": "book:1"
+    },
+    {
+      "id": "Q-EN-06",
+      "category": "variant_en",
+      "lang": "en",
+      "query": "Shabwa ancient capital of Hadramawt",
+      "relevant_doc_ids": ["site:6", "civilization:2"],
+      "primary_doc_id": "site:6"
+    },
+    {
+      "id": "Q-EN-07",
+      "category": "artifact_en",
+      "lang": "en",
+      "query": "bronze incense burner ibex",
+      "relevant_doc_ids": ["artifact:15", "article:4", "civilization:4"],
+      "primary_doc_id": "artifact:15"
+    },
+    {
+      "id": "Q-EN-08",
+      "category": "site_en",
+      "lang": "en",
+      "query": "Zafar capital of Himyar",
+      "relevant_doc_ids": ["site:8", "civilization:3"],
+      "primary_doc_id": "site:8"
+    }
+  ],
+  "out_of_domain_queries": [
+    {"id": "OOD-AR-01", "lang": "ar", "query": "ما هي عاصمة فرنسا؟"},
+    {"id": "OOD-AR-02", "lang": "ar", "query": "كيف أطبخ الكبسة السعودية في البيت؟"},
+    {"id": "OOD-AR-03", "lang": "ar", "query": "ما هو سعر عملة بيتكوين اليوم؟"},
+    {"id": "OOD-AR-04", "lang": "ar", "query": "شرح خوارزمية الفرز السريع في لغة بايثون"},
+    {"id": "OOD-EN-01", "lang": "en", "query": "Who won the 2022 FIFA World Cup?"},
+    {"id": "OOD-EN-02", "lang": "en", "query": "Best recipe for Italian pasta carbonara"},
+    {"id": "OOD-EN-03", "lang": "en", "query": "Quantum computing qubits and entanglement"},
+    {"id": "OOD-EN-04", "lang": "en", "query": "Stock market forecast for electric vehicles"}
+  ],
+  "recommendation_cases": [
+    {
+      "id": "REC-01",
+      "doc_id": "site:1",
+      "lang": "ar",
+      "expected_related_any": ["civilization:1", "site:2", "site:3", "inscription:4", "inscription:2"]
+    },
+    {
+      "id": "REC-02",
+      "doc_id": "civilization:1",
+      "lang": "ar",
+      "expected_related_any": ["site:1", "site:2", "site:3", "article:1", "inscription:1", "book:1"]
+    },
+    {
+      "id": "REC-03",
+      "doc_id": "inscription:4",
+      "lang": "en",
+      "expected_related_any": ["site:1", "civilization:1", "artifact:12", "article:2"]
+    },
+    {
+      "id": "REC-04",
+      "doc_id": "site:4",
+      "lang": "en",
+      "expected_related_any": ["civilization:2", "book:7", "artifact:4", "artifact:5", "artifact:6"]
+    }
+  ]
+}

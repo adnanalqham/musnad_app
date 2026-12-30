@@ -1,0 +1,40 @@
+{
+  "built_at": "2026-12-29T07:17:24.708559+00:00",
+  "phase": "Phase 3 — Experimental Archaeological Image Matching",
+  "num_images": 26,
+  "models": {
+    "mobilenetv2_pad": {
+      "name": "MobileNetV2-12 (ImageNet-1K pretrained, ONNX penultimate layer '472')",
+      "preprocessing": "aspect-preserving resize + neutral plinth pad (no cropping)",
+      "embedding_dim": 1280,
+      "source": "https://github.com/onnx/models/raw/main/validated/vision/classification/mobilenet/model/mobilenetv2-12.onnx"
+    },
+    "mobilenetv2_crop": {
+      "name": "MobileNetV2-12 (ImageNet-1K pretrained, ONNX penultimate layer '472')",
+      "preprocessing": "standard ImageNet resize(256) + center_crop(224)",
+      "embedding_dim": 1280,
+      "source": "https://github.com/onnx/models/raw/main/validated/vision/classification/mobilenet/model/mobilenetv2-12.onnx"
+    },
+    "classical": {
+      "name": "Classical HSV Color (256-D) + 4x4 Sobel Gradient Orientation Grid (128-D)",
+      "preprocessing": "resize(224x224) + sqrt-normalized HSV + Sobel spatial grid",
+      "embedding_dim": 384,
+      "source": "Local NumPy/Pillow baseline (zero pretrained weights)"
+    }
+  },
+  "thresholds": {
+    "mobilenetv2_crop": {
+      "min": 0.56,
+      "strong": 0.7
+    },
+    "mobilenetv2_pad": {
+      "min": 0.63,
+      "strong": 0.75
+    },
+    "classical": {
+      "min": 0.76,
+      "strong": 0.86
+    }
+  },
+  "disclaimer": "Visual similarity is an experimental technical indicator only, NOT confirmed archaeological identification."
+}

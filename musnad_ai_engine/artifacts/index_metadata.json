@@ -1,0 +1,48 @@
+{
+  "built_at": "2026-12-29T07:02:38.880418+00:00",
+  "phase": "Phase 2 — Dual-Language TF-IDF + Cosine Similarity",
+  "total_documents": 67,
+  "documents_by_type": {
+    "article": 6,
+    "artifact": 26,
+    "book": 8,
+    "civilization": 6,
+    "figure": 6,
+    "inscription": 5,
+    "site": 10
+  },
+  "ar_published_docs": 67,
+  "en_published_docs": 66,
+  "vocab_sizes": {
+    "ar_word": 6366,
+    "ar_char_wb": 14893,
+    "en_word": 5086,
+    "en_char_wb": 12954
+  },
+  "config": {
+    "remove_stopwords": true,
+    "apply_light_ar_norm": true,
+    "field_boost": true,
+    "title_boost": 3,
+    "summary_boost": 2,
+    "word_ngram_range": [
+      1,
+      2
+    ],
+    "char_ngram_range": [
+      3,
+      5
+    ],
+    "sublinear_tf": true,
+    "norm": "l2",
+    "hybrid_weights": {
+      "word_cosine": 0.65,
+      "char_cosine": 0.35
+    },
+    "min_similarity_threshold_ar": 0.14,
+    "min_similarity_threshold_en": 0.14,
+    "min_word_coverage_multi_term": 0.6,
+    "short_doc_artifact_dampening": 0.7
+  },
+  "disclaimer": "TF-IDF + Cosine Similarity is a classical statistical Information Retrieval and Content-Based Recommendation model — NOT a conversational LLM."
+}

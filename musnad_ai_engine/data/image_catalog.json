@@ -1,0 +1,996 @@
+[
+  {
+    "media_id": 1,
+    "doc_id": "artifact:1",
+    "filename": "barran-temple-01.webp",
+    "asset_path": "assets/images/archive/barran-temple-01.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/barran-temple-01.webp",
+    "exists": true,
+    "bytes": 39370,
+    "sha256": "b81e8a91e5c3e081bebf42fd54af80797ce65a9a44c7189b29b4e9a4d9347bfa",
+    "width": 1024,
+    "height": 768,
+    "title_ar": "أعمدة معبد برّان (عرش بلقيس) — مأرب",
+    "title_en": "Pillars of Barran Temple (Arsh Bilqis), Ma'rib",
+    "caption_ar": "الأعمدة المتجانسة الخمسة في مقدمة معبد برّان السبئي بمأرب، أحد أبرز معالم عبادة الإله إلمقه.",
+    "caption_en": "Five limestone monolith pillars framing the sanctuary entrance of Barran Temple in Ma'rib, Yemen.",
+    "creator": "twiga_swala",
+    "source_institution": "Flickr (Openverse Index)",
+    "license_name": "CC BY-SA 2.0",
+    "source_url": "https://www.flickr.com/photo.gne?id=2286631026",
+    "location_note": "Ma'rib, Yemen",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 1,
+        "title_ar": "معبد برّان (عرش بلقيس)",
+        "title_en": "Barran Temple (Arsh Bilqis)",
+        "role": "hero"
+      },
+      {
+        "entity_type": "figure",
+        "entity_id": 3,
+        "title_ar": "يدع إيل ذرح بن سمهعلي",
+        "title_en": "Yada'il Dharih bin Sumhu'ali",
+        "role": "portrait_or_artifact"
+      },
+      {
+        "entity_type": "book",
+        "entity_id": 2,
+        "title_ar": "براً وبحراً: تاريخ جنوب الجزيرة العربية قبل الإسلام من خلال النقوش",
+        "title_en": "By Land and by Sea: A History of South Arabia before Islam Recounted from Inscriptions",
+        "role": "cover_reference"
+      }
+    ]
+  },
+  {
+    "media_id": 2,
+    "doc_id": "artifact:2",
+    "filename": "barran-temple-02.webp",
+    "asset_path": "assets/images/archive/barran-temple-02.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/barran-temple-02.webp",
+    "exists": true,
+    "bytes": 52982,
+    "sha256": "d7a1b54f658d32d7c6aeafdade7872d085409c27df6dd95a734b5d395810a083",
+    "width": 1024,
+    "height": 768,
+    "title_ar": "ساحة وأعمدة معبد برّان من زاوية جانبية — مأرب",
+    "title_en": "Barran Temple Courtyard and Monoliths, Ma'rib",
+    "caption_ar": "تكشف الزاوية الجانبية دقة نحت الجدران الحجرية المحيطة بفناء معبد برّان.",
+    "caption_en": "Side elevation showing the dressed ashlar enclosure surrounding the Barran Temple courtyard.",
+    "creator": "twiga_swala",
+    "source_institution": "Flickr (Openverse Index)",
+    "license_name": "CC BY-SA 2.0",
+    "source_url": "https://www.flickr.com/photo.gne?id=2285844151",
+    "location_note": "Ma'rib, Yemen",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 1,
+        "title_ar": "معبد برّان (عرش بلقيس)",
+        "title_en": "Barran Temple (Arsh Bilqis)",
+        "role": "gallery"
+      },
+      {
+        "entity_type": "site",
+        "entity_id": 2,
+        "title_ar": "معبد أوام (محرم بلقيس)",
+        "title_en": "Awam Temple (Mahram Bilqis)",
+        "role": "gallery"
+      },
+      {
+        "entity_type": "book",
+        "entity_id": 6,
+        "title_ar": "ملف إدراج معالم مملكة سبأ القديمة في مأرب بالتراث العالمي",
+        "title_en": "Landmarks of the Ancient Kingdom of Saba, Marib — UNESCO Dossier #1700",
+        "role": "cover_reference"
+      },
+      {
+        "entity_type": "article",
+        "entity_id": 1,
+        "title_ar": "كيف حوّل السبئيون سيول وادي أذنة إلى حديقة حضارية وسط الصحراء؟",
+        "title_en": "How Saba Turned Seasonal Flash Floods into an Oasis Civilization",
+        "role": "hero"
+      }
+    ]
+  },
+  {
+    "media_id": 3,
+    "doc_id": "artifact:3",
+    "filename": "barran-temple-03.webp",
+    "asset_path": "assets/images/archive/barran-temple-03.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/barran-temple-03.webp",
+    "exists": true,
+    "bytes": 53360,
+    "sha256": "a0304f13f4c0401d634a4a98c8de31969a5d3455576b6ba47ac594663977f007",
+    "width": 1024,
+    "height": 768,
+    "title_ar": "منصة معبد برّان الحجرية والأعمدة الخمسة — مأرب",
+    "title_en": "Barran Temple Podium and Five Columns, Ma'rib",
+    "caption_ar": "تفصيل لمنصة التأسيس الحجرية التي تعلوها الأعمدة المتقاربة في برّان.",
+    "caption_en": "Detail of the raised stone terrace supporting the Barran Temple colonnade.",
+    "creator": "twiga_swala",
+    "source_institution": "Flickr (Openverse Index)",
+    "license_name": "CC BY-SA 2.0",
+    "source_url": "https://www.flickr.com/photo.gne?id=2285842541",
+    "location_note": "Ma'rib, Yemen",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 1,
+        "title_ar": "معبد برّان (عرش بلقيس)",
+        "title_en": "Barran Temple (Arsh Bilqis)",
+        "role": "gallery"
+      },
+      {
+        "entity_type": "site",
+        "entity_id": 3,
+        "title_ar": "سد مأرب القديم",
+        "title_en": "Great Dam of Ma’rib",
+        "role": "hero"
+      }
+    ]
+  },
+  {
+    "media_id": 4,
+    "doc_id": "artifact:4",
+    "filename": "shibam-panorama.webp",
+    "asset_path": "assets/images/archive/shibam-panorama.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/shibam-panorama.webp",
+    "exists": true,
+    "bytes": 89322,
+    "sha256": "dbf7ec13bb0fd50331e936ea195638246b8c5213ffeeffef0919b3d75d4d3a3f",
+    "width": 1024,
+    "height": 625,
+    "title_ar": "بانوراما مدينة شبام حضرموت عند الشروق",
+    "title_en": "Panorama of Shibam Hadhramaut at Sunrise",
+    "caption_ar": "شبام في قلب وادي حضرموت؛ نموذج معماري تاريخي للمدن المحصنة المبنية باللبن والطين.",
+    "caption_en": "Shibam in Wadi Hadhramaut, a fortified urban landscape of earthen high-rise dwellings.",
+    "creator": "twiga_swala",
+    "source_institution": "Flickr (Openverse Index)",
+    "license_name": "CC BY-SA 2.0",
+    "source_url": "https://www.flickr.com/photo.gne?id=2286391487",
+    "location_note": "Shibam, Hadhramaut, Yemen",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 4,
+        "title_ar": "مدينة شبام حضرموت التاريخية",
+        "title_en": "Old Walled City of Shibam",
+        "role": "hero"
+      },
+      {
+        "entity_type": "book",
+        "entity_id": 7,
+        "title_ar": "العمارة الطينية والحجرية في حضرموت وصنعاء القديمة",
+        "title_en": "UNESCO World Heritage Properties in Yemen — Architectural Records",
+        "role": "cover_reference"
+      }
+    ]
+  },
+  {
+    "media_id": 5,
+    "doc_id": "artifact:5",
+    "filename": "shibam-towers.webp",
+    "asset_path": "assets/images/archive/shibam-towers.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/shibam-towers.webp",
+    "exists": true,
+    "bytes": 80452,
+    "sha256": "27763c911c88ae3f08ffa98003043962f242e5d367cd834fd2ba480c6e4fe3e0",
+    "width": 1024,
+    "height": 768,
+    "title_ar": "واجهات أبراج شبام الطينية — حضرموت",
+    "title_en": "Mud-Brick Tower Facades of Shibam, Hadhramaut",
+    "caption_ar": "الواجهات المرتفعة المطلية بالجص الأبيض لحماية الطوابق العليا من الأمطار.",
+    "caption_en": "Lime-plastered upper stories designed to shed seasonal rainwater.",
+    "creator": "twiga_swala",
+    "source_institution": "Flickr (Openverse Index)",
+    "license_name": "CC BY-SA 2.0",
+    "source_url": "https://www.flickr.com/photo.gne?id=2286374423",
+    "location_note": "Shibam, Hadhramaut, Yemen",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 4,
+        "title_ar": "مدينة شبام حضرموت التاريخية",
+        "title_en": "Old Walled City of Shibam",
+        "role": "gallery"
+      }
+    ]
+  },
+  {
+    "media_id": 6,
+    "doc_id": "artifact:6",
+    "filename": "shibam-palms.webp",
+    "asset_path": "assets/images/archive/shibam-palms.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/shibam-palms.webp",
+    "exists": true,
+    "bytes": 137358,
+    "sha256": "f5706d129b8ac9cba89bc179a3da5aad55464862bfb094a216926744015cdc26",
+    "width": 1024,
+    "height": 768,
+    "title_ar": "سور شبام وبساتين النخيل المحيطة بها",
+    "title_en": "Fortified Wall of Shibam and Surrounding Palm Grove",
+    "caption_ar": "علاقة المدينة المسوّرة بالبساتين الزراعية ومجاري السيول في وادي حضرموت.",
+    "caption_en": "Urban footprint of walled Shibam set against Wadi Hadhramaut floodplains and date palms.",
+    "creator": "twiga_swala",
+    "source_institution": "Flickr (Openverse Index)",
+    "license_name": "CC BY-SA 2.0",
+    "source_url": "https://www.flickr.com/photo.gne?id=2286389731",
+    "location_note": "Shibam, Hadhramaut, Yemen",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "civilization",
+        "entity_id": 2,
+        "title_ar": "مملكة حضرموت",
+        "title_en": "Kingdom of Hadhramaut",
+        "role": "hero"
+      },
+      {
+        "entity_type": "site",
+        "entity_id": 4,
+        "title_ar": "مدينة شبام حضرموت التاريخية",
+        "title_en": "Old Walled City of Shibam",
+        "role": "gallery"
+      }
+    ]
+  },
+  {
+    "media_id": 7,
+    "doc_id": "artifact:7",
+    "filename": "sanaa-old-city.webp",
+    "asset_path": "assets/images/archive/sanaa-old-city.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/sanaa-old-city.webp",
+    "exists": true,
+    "bytes": 241280,
+    "sha256": "1442fb6ec60f5ff544084528def7453561783e4e679df524d54d9782b170050b",
+    "width": 1024,
+    "height": 642,
+    "title_ar": "نسيج مدينة صنعاء القديمة المعماري",
+    "title_en": "Architectural Fabric of the Old City of Sana'a",
+    "caption_ar": "صنعاء القديمة بأحزمتها الجصية الهندسية وتقاليدها المعمارية المتصلة منذ عصور اليمن القديم.",
+    "caption_en": "Old City of Sana'a, reflecting continuous highland urban masonry and ornamental gypsum work.",
+    "creator": "Rod Waddington",
+    "source_institution": "Flickr (Openverse Index)",
+    "license_name": "CC BY-SA 2.0",
+    "source_url": "https://www.flickr.com/photo.gne?id=14461459280",
+    "location_note": "Sana'a, Yemen",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 5,
+        "title_ar": "مدينة صنعاء القديمة",
+        "title_en": "Old City of Sana'a",
+        "role": "hero"
+      },
+      {
+        "entity_type": "book",
+        "entity_id": 5,
+        "title_ar": "المفصل في تاريخ العرب قبل الإسلام (أجزاء اليمن القديم)",
+        "title_en": "المفصل في تاريخ العرب قبل الإسلام",
+        "role": "cover_reference"
+      }
+    ]
+  },
+  {
+    "media_id": 8,
+    "doc_id": "artifact:8",
+    "filename": "sanaa-facades.webp",
+    "asset_path": "assets/images/archive/sanaa-facades.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/sanaa-facades.webp",
+    "exists": true,
+    "bytes": 177434,
+    "sha256": "55cddf0d6c83f0d29a5273108446d877436ce914bf046ff7911e4e131f23713d",
+    "width": 1024,
+    "height": 684,
+    "title_ar": "تفاصيل القمريات والزخارف الجصية في صنعاء القديمة",
+    "title_en": "Qamariya Windows and Gypsum Friezes, Sana'a",
+    "caption_ar": "أقواس القمريات والكسوة الجصية في الواجهات الجنوبية لمباني صنعاء القديمة.",
+    "caption_en": "Intricate gypsum tracery and stained-glass qamariya arches across Sana'a facades.",
+    "creator": "Rod Waddington",
+    "source_institution": "Flickr (Openverse Index)",
+    "license_name": "CC BY-SA 2.0",
+    "source_url": "https://www.flickr.com/photo.gne?id=12652620853",
+    "location_note": "Sana'a, Yemen",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 5,
+        "title_ar": "مدينة صنعاء القديمة",
+        "title_en": "Old City of Sana'a",
+        "role": "gallery"
+      }
+    ]
+  },
+  {
+    "media_id": 9,
+    "doc_id": "artifact:9",
+    "filename": "socotra-dragonsblood.webp",
+    "asset_path": "assets/images/archive/socotra-dragonsblood.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/socotra-dragonsblood.webp",
+    "exists": true,
+    "bytes": 77918,
+    "sha256": "4beae6d7ada381f4267cba37b2cdd3097281dd7e36aaeb461e583841f758ab8c",
+    "width": 1024,
+    "height": 683,
+    "title_ar": "أشجار دم الأخوين في هضبة فرمهين — سقطرى",
+    "title_en": "Dragon's Blood Trees on Firmhin Plateau, Socotra",
+    "caption_ar": "أشجار دم الأخوين النادرة في سقطرى؛ التي عُرفت قديماً في مصادر التجارة البحرية الهندية بالصمغ الأحمر.",
+    "caption_en": "Dracaena cinnabari forest at dawn on Socotra, prized in ancient Indian Ocean resin trade.",
+    "creator": "valerian.guillot",
+    "source_institution": "Flickr (Openverse Index)",
+    "license_name": "CC BY 2.0",
+    "source_url": "https://www.flickr.com/photo.gne?id=16678684240",
+    "location_note": "Socotra, Yemen",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 9,
+        "title_ar": "سقطرى (هضبة فرمهين ومنابع اللبان ودم الأخوين)",
+        "title_en": "Socotra — Firmhin Plateau & Incense Coast",
+        "role": "hero"
+      }
+    ]
+  },
+  {
+    "media_id": 10,
+    "doc_id": "artifact:10",
+    "filename": "socotra-frankincense.webp",
+    "asset_path": "assets/images/archive/socotra-frankincense.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/socotra-frankincense.webp",
+    "exists": true,
+    "bytes": 129626,
+    "sha256": "e3acafa779266a89b5924bc94c291e5724364371dccef380992993ffbcc283e1",
+    "width": 1024,
+    "height": 683,
+    "title_ar": "شجرة لبان سقطرية فوق جرف مطل على البحر",
+    "title_en": "Frankincense Tree on Coastal Cliffs, Socotra",
+    "caption_ar": "اللبان والراتنجات العطرية شكلت أحد أعمدة التجارة الدولية التي ربطت جنوب الجزيرة العربية بالبحر المتوسط.",
+    "caption_en": "Incense-bearing Boswellia trees anchored the ancient aromatic trade linking South Arabia to the Mediterranean.",
+    "creator": "valerian.guillot",
+    "source_institution": "Flickr (Openverse Index)",
+    "license_name": "CC BY 2.0",
+    "source_url": "https://www.flickr.com/photo.gne?id=24265908553",
+    "location_note": "Socotra, Yemen",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 9,
+        "title_ar": "سقطرى (هضبة فرمهين ومنابع اللبان ودم الأخوين)",
+        "title_en": "Socotra — Firmhin Plateau & Incense Coast",
+        "role": "gallery"
+      },
+      {
+        "entity_type": "article",
+        "entity_id": 3,
+        "title_ar": "من جروف سقطرى إلى المتوسط: كيف رسمت أشجار اللبان خريطة الممالك اليمنية؟",
+        "title_en": "From Socotra Cliffs to the Mediterranean: How Aromatic Resins Shaped South Arabia",
+        "role": "hero"
+      }
+    ]
+  },
+  {
+    "media_id": 11,
+    "doc_id": "artifact:11",
+    "filename": "sabaean-bronze-plaque-sphinx.webp",
+    "asset_path": "assets/images/archive/sabaean-bronze-plaque-sphinx.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/sabaean-bronze-plaque-sphinx.webp",
+    "exists": true,
+    "bytes": 84994,
+    "sha256": "cf11ff7e7b341857efdaba385292cb480872ffa4e870d7d1334df2168e21f6af",
+    "width": 683,
+    "height": 1024,
+    "title_ar": "لوحة برونزية سبئية بنقش مسندي وزخرفة كائنات مجنحة",
+    "title_en": "South Arabian Bronze Plaque with Sabaean Inscription",
+    "caption_ar": "لوحة برونزية موثقة (نحو القرن الأول ق.م – الثاني م) تبرز إتقان السبئيين لفن السباكة والنقش البارز.",
+    "caption_en": "Inscribed bronze votive plaque (c. 1st c. BCE – 2nd c. CE) illustrating South Arabian casting and relief script.",
+    "creator": "Gary Lee Todd, Ph.D.",
+    "source_institution": "Flickr (CC0 Museum Photography)",
+    "license_name": "CC0 1.0",
+    "source_url": "https://www.flickr.com/photo.gne?id=36534886446",
+    "location_note": "Museum collection (provenance: Yemen)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "civilization",
+        "entity_id": 1,
+        "title_ar": "مملكة سبأ",
+        "title_en": "Kingdom of Saba",
+        "role": "hero"
+      },
+      {
+        "entity_type": "inscription",
+        "entity_id": 2,
+        "title_ar": "لوحة برونزية سبئية متوجة بكائنين مجنحين وشجرة نخيل",
+        "title_en": "Sabaean Bronze Plaque with Winged Sphinxes",
+        "role": "plate"
+      }
+    ]
+  },
+  {
+    "media_id": 12,
+    "doc_id": "artifact:12",
+    "filename": "fitzwilliam-sabaean-stone.webp",
+    "asset_path": "assets/images/archive/fitzwilliam-sabaean-stone.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/fitzwilliam-sabaean-stone.webp",
+    "exists": true,
+    "bytes": 109704,
+    "sha256": "4af89b8c1e0b81cd9a96c1f25d4250d5971bd1049d6b10a2a540e2c743680d40",
+    "width": 1024,
+    "height": 681,
+    "title_ar": "جزء من نقش سبئي حجري — متحف فيتزويليام",
+    "title_en": "Fragment of a Sabaean Stone Inscription — Fitzwilliam Museum",
+    "caption_ar": "الإضاءة الجانبية تبرز الصرامة الهندسية وتناسب الخطوط العمودية والدائرية في الكتابة المسندية النُصُبية.",
+    "caption_en": "Raking museum light highlights the crisp geometric proportion of monumental Musnad lettering.",
+    "creator": "p_a_h",
+    "source_institution": "Fitzwilliam Museum / Flickr",
+    "license_name": "CC BY 2.0",
+    "source_url": "https://www.flickr.com/photo.gne?id=17103013201",
+    "location_note": "Fitzwilliam Museum, Cambridge (origin: Ancient South Arabia)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "inscription",
+        "entity_id": 4,
+        "title_ar": "كُسارة نقش سبئي حجري — متحف فيتزويليام",
+        "title_en": "Sabaean Stone Inscription Fragment (Fitzwilliam)",
+        "role": "plate"
+      },
+      {
+        "entity_type": "book",
+        "entity_id": 3,
+        "title_ar": "تاريخ اليمن القديم",
+        "title_en": "تاريخ اليمن القديم",
+        "role": "cover_reference"
+      },
+      {
+        "entity_type": "article",
+        "entity_id": 2,
+        "title_ar": "قراءة الخط المسند بلا أوهام: ما تقوله النقوش وما تصمت عنه",
+        "title_en": "Reading Musnad Without Myth: What Inscriptions Say—and Where They Stay Silent",
+        "role": "hero"
+      }
+    ]
+  },
+  {
+    "media_id": 13,
+    "doc_id": "artifact:13",
+    "filename": "yeha-sabaean-blocks.webp",
+    "asset_path": "assets/images/archive/yeha-sabaean-blocks.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/yeha-sabaean-blocks.webp",
+    "exists": true,
+    "bytes": 170934,
+    "sha256": "2125f10035c8eb617e9f5cdec42089e92b563020512d7f8ca0847fa5151005ec",
+    "width": 1023,
+    "height": 547,
+    "title_ar": "كتل حجرية بنقوش سبئية في موقع ييحا (إثيوبيا)",
+    "title_en": "Ancient Blocks with Sabaean Inscriptions, Yeha, Ethiopia",
+    "caption_ar": "ملاحظة جغرافية: يقع موقع ييحا في إثيوبيا وليس داخل اليمن، ويُستشهد به هنا لتوثيق الامتداد الثقافي والكتابي السبئي عبر البحر الأحمر.",
+    "caption_en": "Geographic note: Located in northern Ethiopia (not Yemen), cited strictly as evidence of cross-Red Sea Sabaean epigraphic exchange.",
+    "creator": "A. Davey",
+    "source_institution": "Flickr (Openverse Index)",
+    "license_name": "CC BY 2.0",
+    "source_url": "https://www.flickr.com/photo.gne?id=3146498586",
+    "location_note": "Yeha, Tigray, Ethiopia (Sabaean cultural sphere)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "article",
+        "entity_id": 5,
+        "title_ar": "ملاحظة بحثية: أصداء السبئيين عبر البحر الأحمر في موقع ييحا (إثيوبيا)",
+        "title_en": "Research Note: Sabaean Echoes Across the Red Sea at Yeha, Ethiopia",
+        "role": "hero"
+      }
+    ]
+  },
+  {
+    "media_id": 14,
+    "doc_id": "artifact:14",
+    "filename": "met-sabaean-votive-plaque.webp",
+    "asset_path": "assets/images/archive/met-sabaean-votive-plaque.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/met-sabaean-votive-plaque.webp",
+    "exists": true,
+    "bytes": 290884,
+    "sha256": "563986505dff1ea77905c7cb1f53249a5da49df467d503c1c64186d85f362384",
+    "width": 1400,
+    "height": 1867,
+    "title_ar": "لوحة نذرية نحاسية بنقش سبئي — متحف المتروبوليتان (327483)",
+    "title_en": "Votive Plaque Inscribed with Sabaean Dedication — The Met (327483)",
+    "caption_ar": "قطعة موثقة ضمن أرشيف المتروبوليتان المفتوح (أواخر الألفية الأولى ق.م تقريباً)، من جنوب غرب الجزيرة العربية.",
+    "caption_en": "Late 1st-millennium BCE copper-alloy votive dedication plaque from Southwestern Arabia (The Met, CC0).",
+    "creator": "The Metropolitan Museum of Art",
+    "source_institution": "The Met Open Access",
+    "license_name": "CC0 1.0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/327483",
+    "location_note": "The Met, New York (Southwestern Arabia)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 2,
+        "title_ar": "معبد أوام (محرم بلقيس)",
+        "title_en": "Awam Temple (Mahram Bilqis)",
+        "role": "hero"
+      },
+      {
+        "entity_type": "inscription",
+        "entity_id": 1,
+        "title_ar": "لوحة نذرية نحاسية بنقش سبئي (المتروبوليتان 327483)",
+        "title_en": "Sabaean Copper-Alloy Votive Plaque (The Met 327483)",
+        "role": "plate"
+      },
+      {
+        "entity_type": "book",
+        "entity_id": 1,
+        "title_ar": "المعجم السبئي (باللغات الإنجليزية والفرنسية والعربية)",
+        "title_en": "Sabaic Dictionary / Dictionnaire sabéen",
+        "role": "cover_reference"
+      }
+    ]
+  },
+  {
+    "media_id": 15,
+    "doc_id": "artifact:15",
+    "filename": "met-bronze-incense-ibex.webp",
+    "asset_path": "assets/images/archive/met-bronze-incense-ibex.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/met-bronze-incense-ibex.webp",
+    "exists": true,
+    "bytes": 78328,
+    "sha256": "831f6eebcdeaa20c64cf72d2772f0bf54584942deabe5d30ba39bae0286b6a56",
+    "width": 1400,
+    "height": 1750,
+    "title_ar": "مبخرة برونزية مزينة بتمثال الوعل — متحف المتروبوليتان (324075)",
+    "title_en": "Bronze Incense Burner with Ibex — The Met (324075)",
+    "caption_ar": "الوعل رمز مقدس ومتكرر في الفن السبئي والمعماري في اليمن القديم، يظهر هنا على مبخرة برونزية نادرة.",
+    "caption_en": "The ibex—a prominent sacred motif in ancient Yemeni art—mounted on a cast bronze incense burner (The Met, CC0).",
+    "creator": "The Metropolitan Museum of Art",
+    "source_institution": "The Met Open Access",
+    "license_name": "CC0 1.0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/324075",
+    "location_note": "The Met, New York (Southwestern Arabia)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "civilization",
+        "entity_id": 4,
+        "title_ar": "مملكة معين",
+        "title_en": "Kingdom of Ma'in",
+        "role": "hero"
+      },
+      {
+        "entity_type": "site",
+        "entity_id": 10,
+        "title_ar": "مجموعة جنوب غرب الجزيرة العربية واليمن — متحف المتروبوليتان",
+        "title_en": "Southwestern Arabia & Yemen — The Met Collection",
+        "role": "gallery"
+      },
+      {
+        "entity_type": "book",
+        "entity_id": 4,
+        "title_ar": "كتالوجات ومصادر آثار جنوب غرب الجزيرة العربية في المتروبوليتان",
+        "title_en": "Ancient West Asian & South Arabian Collection Records",
+        "role": "cover_reference"
+      },
+      {
+        "entity_type": "article",
+        "entity_id": 4,
+        "title_ar": "البرونز والمرمر في فنون اليمن القديم: قراءة في رموز الوعل والثور",
+        "title_en": "Bronze and Alabaster: Reading the Ibex and Bull in South Arabian Art",
+        "role": "hero"
+      }
+    ]
+  },
+  {
+    "media_id": 16,
+    "doc_id": "artifact:16",
+    "filename": "met-bronze-bull-standing.webp",
+    "asset_path": "assets/images/archive/met-bronze-bull-standing.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/met-bronze-bull-standing.webp",
+    "exists": true,
+    "bytes": 77844,
+    "sha256": "303a700e378efab04861f66a99290c7967d5a355d273cf1fa83fe9075608273f",
+    "width": 1400,
+    "height": 1113,
+    "title_ar": "تمثال ثور برونزي واقف — متحف المتروبوليتان (324027)",
+    "title_en": "Standing Bronze Bull — The Met (324027)",
+    "caption_ar": "أحد النماذج النذرية لتمثال الثور المرتبط بشعائر المعابد والزراعة في ممالك اليمن القديم.",
+    "caption_en": "Votive bronze bull figure reflecting temple ritual traditions of ancient South Arabian kingdoms (The Met, CC0).",
+    "creator": "The Metropolitan Museum of Art",
+    "source_institution": "The Met Open Access",
+    "license_name": "CC0 1.0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/324027",
+    "location_note": "The Met, New York (Southwestern Arabia)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "civilization",
+        "entity_id": 6,
+        "title_ar": "مملكة أوسان",
+        "title_en": "Kingdom of Awsan",
+        "role": "hero"
+      },
+      {
+        "entity_type": "figure",
+        "entity_id": 1,
+        "title_ar": "كرب إيل وتر بن ذمار علي",
+        "title_en": "Karib'il Watar bin Dhamar'ali",
+        "role": "portrait_or_artifact"
+      }
+    ]
+  },
+  {
+    "media_id": 17,
+    "doc_id": "artifact:17",
+    "filename": "met-alabaster-head-man.webp",
+    "asset_path": "assets/images/archive/met-alabaster-head-man.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/met-alabaster-head-man.webp",
+    "exists": true,
+    "bytes": 55758,
+    "sha256": "68f4b9ac87ecfbd07a66f9e7db9990b7bdc7912c35c7b133bae880267ffc20ca",
+    "width": 1400,
+    "height": 1750,
+    "title_ar": "رأس رجل منحوت من المرمر (الكالسيت) — متحف المتروبوليتان (326693)",
+    "title_en": "Alabaster Head of a Man — The Met (326693)",
+    "caption_ar": "مثال للنحت الجنائزي الكالسيتي خلال الحقبة الحميرية المتأخرة (القرنان الثالث–الرابع الميلاديان تقريباً).",
+    "caption_en": "Funerary portrait head carved in South Arabian calcite-alabaster from the late antique Himyarite horizon (The Met, CC0).",
+    "creator": "The Metropolitan Museum of Art",
+    "source_institution": "The Met Open Access",
+    "license_name": "CC0 1.0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/326693",
+    "location_note": "The Met, New York (Southwestern Arabia)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 8,
+        "title_ar": "ظفار (عاصمة مملكة حمير)",
+        "title_en": "Zafar (Capital of Himyar)",
+        "role": "hero"
+      },
+      {
+        "entity_type": "figure",
+        "entity_id": 2,
+        "title_ar": "شمر يهرعش الثالث",
+        "title_en": "Shammar Yuhar'ish III",
+        "role": "portrait_or_artifact"
+      },
+      {
+        "entity_type": "book",
+        "entity_id": 8,
+        "title_ar": "دراسات في تاريخ حمير والتحولات الدينية في العصر المتأخر",
+        "title_en": "Studies on Himyar and Late Antique South Arabia",
+        "role": "cover_reference"
+      }
+    ]
+  },
+  {
+    "media_id": 18,
+    "doc_id": "artifact:18",
+    "filename": "met-alabaster-male-figure.webp",
+    "asset_path": "assets/images/archive/met-alabaster-male-figure.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/met-alabaster-male-figure.webp",
+    "exists": true,
+    "bytes": 35870,
+    "sha256": "20a63bab3747e25cdeba1d8b2e35ba7ae43ca0f8f9d2cd335b26fc8aac11cc66",
+    "width": 1400,
+    "height": 2054,
+    "title_ar": "تمثال رجل واقف من المرمر بنقش مسندي على القاعدة (326695)",
+    "title_en": "Standing Male Figure in Alabaster — The Met (326695)",
+    "caption_ar": "نُقشت على القاعدة حروف مسندية تشير إلى صاحب التمثال وعشيرته وفق وصف المتحف.",
+    "caption_en": "Base bears an incised Musnad inscription identifying the dedicator and his clan per The Met catalogue.",
+    "creator": "The Metropolitan Museum of Art",
+    "source_institution": "The Met Open Access",
+    "license_name": "CC0 1.0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/326695",
+    "location_note": "The Met, New York (Southwestern Arabia)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "civilization",
+        "entity_id": 3,
+        "title_ar": "مملكة حمير",
+        "title_en": "Kingdom of Himyar",
+        "role": "hero"
+      },
+      {
+        "entity_type": "site",
+        "entity_id": 8,
+        "title_ar": "ظفار (عاصمة مملكة حمير)",
+        "title_en": "Zafar (Capital of Himyar)",
+        "role": "gallery"
+      },
+      {
+        "entity_type": "figure",
+        "entity_id": 4,
+        "title_ar": "أبو كرب أسعد (أسعد الكامل)",
+        "title_en": "Abu Karib As'ad",
+        "role": "portrait_or_artifact"
+      },
+      {
+        "entity_type": "inscription",
+        "entity_id": 5,
+        "title_ar": "مقارنة أسماء الممالك اليمنية القديمة بالخط المسند",
+        "title_en": "Ancient Yemeni Kingdom Names in Musnad Unicode",
+        "role": "plate"
+      }
+    ]
+  },
+  {
+    "media_id": 19,
+    "doc_id": "artifact:19",
+    "filename": "met-copper-lion.webp",
+    "asset_path": "assets/images/archive/met-copper-lion.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/met-copper-lion.webp",
+    "exists": true,
+    "bytes": 68526,
+    "sha256": "b26a0f627a46ba93309dc129a49b6ad811a13462592a2d0211eead832356b21d",
+    "width": 1400,
+    "height": 1049,
+    "title_ar": "تمثال أسد من سبيكة النحاس — متحف المتروبوليتان (329093)",
+    "title_en": "Copper-Alloy Figure of a Lion — The Met (329093)",
+    "caption_ar": "مسبوكة برونزية تمثل حضور رموز القوة الملكية في الفن القتباني والسبئي.",
+    "caption_en": "Bronze lion sculpture illustrating royal and apotropaic iconography in ancient South Arabia (The Met, CC0).",
+    "creator": "The Metropolitan Museum of Art",
+    "source_institution": "The Met Open Access",
+    "license_name": "CC0 1.0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/329093",
+    "location_note": "The Met, New York (Southwestern Arabia)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 6,
+        "title_ar": "شبوة القديمة (عاصمة حضرموت)",
+        "title_en": "Ancient Shabwa",
+        "role": "hero"
+      }
+    ]
+  },
+  {
+    "media_id": 20,
+    "doc_id": "artifact:20",
+    "filename": "met-rasulid-astrolabe.webp",
+    "asset_path": "assets/images/archive/met-rasulid-astrolabe.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/met-rasulid-astrolabe.webp",
+    "exists": true,
+    "bytes": 185648,
+    "sha256": "dd3811e49f666b11c0b56a2415a8c8964484248651315ffb41844dbfedb24dbf",
+    "width": 1400,
+    "height": 1870,
+    "title_ar": "أسطرلاب السلطان الرسولي عمر بن يوسف (690هـ / 1291م)",
+    "title_en": "Astrolabe of Sultan 'Umar ibn Yusuf ibn Rasul (1291 CE)",
+    "caption_ar": "أقدم الأسطرلابات اليمنية الموقعة المحفوظة، من عمل السلطان المظفري عمر بن يوسف بن رسول.",
+    "caption_en": "Signed astronomical instrument from the Rasulid court in Yemen, demonstrating medieval scientific patronage (The Met, CC0).",
+    "creator": "The Metropolitan Museum of Art",
+    "source_institution": "The Met Open Access",
+    "license_name": "CC0 1.0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/444408",
+    "location_note": "The Met, New York (Yemen)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 10,
+        "title_ar": "مجموعة جنوب غرب الجزيرة العربية واليمن — متحف المتروبوليتان",
+        "title_en": "Southwestern Arabia & Yemen — The Met Collection",
+        "role": "hero"
+      },
+      {
+        "entity_type": "figure",
+        "entity_id": 5,
+        "title_ar": "عمر بن يوسف بن عمر بن رسول (الأشرف الثاني)",
+        "title_en": "Sultan 'Umar ibn Yusuf ibn Rasul",
+        "role": "portrait_or_artifact"
+      },
+      {
+        "entity_type": "article",
+        "entity_id": 6,
+        "title_ar": "من العصب اليماني إلى أسطرلاب الرسوليين: تواصل الحرف والعلم بعد الإسلام",
+        "title_en": "من العصب اليماني إلى أسطرلاب الرسوليين: تواصل الحرف والعلم بعد الإسلام",
+        "role": "hero"
+      }
+    ]
+  },
+  {
+    "media_id": 21,
+    "doc_id": "artifact:21",
+    "filename": "met-sulayhid-quran.webp",
+    "asset_path": "assets/images/archive/met-sulayhid-quran.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/met-sulayhid-quran.webp",
+    "exists": true,
+    "bytes": 60434,
+    "sha256": "6314f24f7ee54cb9d68781fa0d3a4f5ebc518898cf3471580ce0f0373d1ab212",
+    "width": 404,
+    "height": 625,
+    "title_ar": "صفحة من المصحف المنسوب للعهد الصليحي (417هـ / 1026م تقريباً)",
+    "title_en": "Folio from the \"Sulayhid Qur'an\" — The Met (453977)",
+    "caption_ar": "شاهدة على التواصل الفني والمخطوطي بين اليمن الصليحي ومصر الفاطمية في القرن الخامس الهجري.",
+    "caption_en": "Gilded manuscript folio illustrating scholarly and artistic exchange between Sulayhid Yemen and Fatimid Cairo (The Met, CC0).",
+    "creator": "The Metropolitan Museum of Art",
+    "source_institution": "The Met Open Access",
+    "license_name": "CC0 1.0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/453977",
+    "location_note": "The Met, New York (Cairo and Yemen)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 10,
+        "title_ar": "مجموعة جنوب غرب الجزيرة العربية واليمن — متحف المتروبوليتان",
+        "title_en": "Southwestern Arabia & Yemen — The Met Collection",
+        "role": "gallery"
+      }
+    ]
+  },
+  {
+    "media_id": 22,
+    "doc_id": "artifact:22",
+    "filename": "met-yemeni-tiraz-ikat.webp",
+    "asset_path": "assets/images/archive/met-yemeni-tiraz-ikat.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/met-yemeni-tiraz-ikat.webp",
+    "exists": true,
+    "bytes": 65860,
+    "sha256": "a8ab9ba190531ad66bc26baafd92da8ae670febab70517ebb9ed41aca3fb3312",
+    "width": 457,
+    "height": 624,
+    "title_ar": "نسيج إيكات يماني (عصب) مطرز بشريط كوفي مذهب (448294)",
+    "title_en": "Yemeni Ikat Tiraz Textile with Gold Inscription — The Met (448294)",
+    "caption_ar": "اشتهرت اليمن تاريخياً بأنسجة «العصب» القطنية المصبوغة التي كانت تُهدى وتُصدّر إلى بلاط بغداد والقاهرة.",
+    "caption_en": "Famed medieval Yemeni ikat textiles traded widely across the early Islamic world (The Met, CC0).",
+    "creator": "The Metropolitan Museum of Art",
+    "source_institution": "The Met Open Access",
+    "license_name": "CC0 1.0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/448294",
+    "location_note": "The Met, New York (Yemen)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 10,
+        "title_ar": "مجموعة جنوب غرب الجزيرة العربية واليمن — متحف المتروبوليتان",
+        "title_en": "Southwestern Arabia & Yemen — The Met Collection",
+        "role": "gallery"
+      }
+    ]
+  },
+  {
+    "media_id": 23,
+    "doc_id": "artifact:23",
+    "filename": "met-alabaster-stele.webp",
+    "asset_path": "assets/images/archive/met-alabaster-stele.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/met-alabaster-stele.webp",
+    "exists": true,
+    "bytes": 14524,
+    "sha256": "cc11ae3b3d3c58d675dac69872682e0c69664c610d262ccac95e8f11275b5732",
+    "width": 487,
+    "height": 624,
+    "title_ar": "مسلة نذرية من المرمر بنقش مسندي على القاعدة (326694)",
+    "title_en": "Alabaster Votive Stele with Musnad Base — The Met (326694)",
+    "caption_ar": "قاعدة مدرجة تحمل سطرين من الحروف المسندية المحفورة بدقة داخل طبقات الكالسيت المعرق.",
+    "caption_en": "Two crisp lines of incised Old South Arabian script across a banded alabaster plinth (The Met, CC0).",
+    "creator": "The Metropolitan Museum of Art",
+    "source_institution": "The Met Open Access",
+    "license_name": "CC0 1.0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/326694",
+    "location_note": "The Met, New York (Southwestern Arabia)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 7,
+        "title_ar": "براقش (يثل القديمة)",
+        "title_en": "Baraqish (Ancient Yathill)",
+        "role": "hero"
+      },
+      {
+        "entity_type": "inscription",
+        "entity_id": 3,
+        "title_ar": "مسلة مرمر نذرية أو جنائزية بنقش مسندي على القاعدة",
+        "title_en": "Alabaster Votive or Funerary Stele (The Met 326694)",
+        "role": "plate"
+      }
+    ]
+  },
+  {
+    "media_id": 24,
+    "doc_id": "artifact:24",
+    "filename": "met-alabaster-vessel.webp",
+    "asset_path": "assets/images/archive/met-alabaster-vessel.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/met-alabaster-vessel.webp",
+    "exists": true,
+    "bytes": 14930,
+    "sha256": "bb212411c11727c37395e4dd17a6671b74b5c9b7227dfa91c417b23b6094a065",
+    "width": 599,
+    "height": 498,
+    "title_ar": "إناء مرمر (كالسيت) مع غطائه — متحف المتروبوليتان (327499)",
+    "title_en": "Calcite-Alabaster Vessel with Lid — The Met (327499)",
+    "caption_ar": "استُخدمت أواني الكالسيت العسلي لحفظ الطيب والبخور ومستحضرات الزينة في المدافن اليمنية القديمة.",
+    "caption_en": "Aromatic and cosmetic jar carved from local banded calcite-alabaster (The Met, CC0).",
+    "creator": "The Metropolitan Museum of Art",
+    "source_institution": "The Met Open Access",
+    "license_name": "CC0 1.0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/327499",
+    "location_note": "The Met, New York (Southwestern Arabia)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "site",
+        "entity_id": 8,
+        "title_ar": "ظفار (عاصمة مملكة حمير)",
+        "title_en": "Zafar (Capital of Himyar)",
+        "role": "gallery"
+      }
+    ]
+  },
+  {
+    "media_id": 25,
+    "doc_id": "artifact:25",
+    "filename": "met-copper-bull-shell.webp",
+    "asset_path": "assets/images/archive/met-copper-bull-shell.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/met-copper-bull-shell.webp",
+    "exists": true,
+    "bytes": 42520,
+    "sha256": "34c2463f6430036eab453c1243a7cb6696dafc1e6fac0ccfc5a8908777f7218d",
+    "width": 493,
+    "height": 625,
+    "title_ar": "تمثال ثور من سبيكة النحاس والصدف — متحف المتروبوليتان (328941)",
+    "title_en": "Standing Bull in Copper Alloy & Shell — The Met (328941)",
+    "caption_ar": "تطعيم العينين بالصدف الأبيض يمنح التمثال النذري تعبيراً حياً رغم صغر حجمه.",
+    "caption_en": "Shell-inlaid eyes lend expressive detail to this South Arabian copper-alloy bull (The Met, CC0).",
+    "creator": "The Metropolitan Museum of Art",
+    "source_institution": "The Met Open Access",
+    "license_name": "CC0 1.0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/328941",
+    "location_note": "The Met, New York (Southwestern Arabia)",
+    "is_directly_linked": false,
+    "linked_entities": []
+  },
+  {
+    "media_id": 26,
+    "doc_id": "artifact:26",
+    "filename": "met-alabaster-ibex-frieze.webp",
+    "asset_path": "assets/images/archive/met-alabaster-ibex-frieze.webp",
+    "thumb_asset_path": "assets/images/archive/thumbs/met-alabaster-ibex-frieze.webp",
+    "exists": true,
+    "bytes": 13768,
+    "sha256": "b3adf3363a0b46ea67de55c493a6e99138c846feb5aca9f071c414b14276cffd",
+    "width": 600,
+    "height": 186,
+    "title_ar": "إفريز مرمر بصف من رؤوس الوعول — متحف المتروبوليتان (325075)",
+    "title_en": "Alabaster Stele Fragment with Ibex Frieze — The Met (325075)",
+    "caption_ar": "عنصر زخرفي شائع في المذابح والنصب الجنائزية بممالك قتبان وسبأ نحو القرن الأول قبل الميلاد.",
+    "caption_en": "Iconic ibex-head architectural frieze typical of late 1st-millennium BCE Qataban and Saba altars (The Met, CC0).",
+    "creator": "The Metropolitan Museum of Art",
+    "source_institution": "The Met Open Access",
+    "license_name": "CC0 1.0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/325075",
+    "location_note": "The Met, New York (Southwestern Arabia)",
+    "is_directly_linked": true,
+    "linked_entities": [
+      {
+        "entity_type": "civilization",
+        "entity_id": 5,
+        "title_ar": "مملكة قتبان",
+        "title_en": "Kingdom of Qataban",
+        "role": "hero"
+      },
+      {
+        "entity_type": "figure",
+        "entity_id": 6,
+        "title_ar": "شهر هلال بن ذرئ كرب",
+        "title_en": "Shahr Hilal bin Dhari'karib",
+        "role": "portrait_or_artifact"
+      }
+    ]
+  }
+]

@@ -1,0 +1,925 @@
+{
+  "methods": {
+    "classical": {
+      "method": "classical",
+      "thresholds": {
+        "min": 0.66,
+        "strong": 0.82
+      },
+      "exact_self_retrieval_top1": 1.0,
+      "cross_photo_same_site_loo": {
+        "num_queries": 10,
+        "precision_at_1": 0.1,
+        "precision_at_3": 0.2667,
+        "recall_at_3": 0.55,
+        "mrr": 0.4167,
+        "details": [
+          {
+            "query_media_id": 1,
+            "query_file": "barran-temple-01.webp",
+            "site_group": "site:1 (Barran Temple)",
+            "relevant_other_ids": [
+              2,
+              3
+            ],
+            "top_3_ids": [
+              5,
+              10,
+              3
+            ],
+            "top_1_score": 0.7528,
+            "p@1": 0.0,
+            "rr": 0.3333
+          },
+          {
+            "query_media_id": 2,
+            "query_file": "barran-temple-02.webp",
+            "site_group": "site:1 (Barran Temple)",
+            "relevant_other_ids": [
+              1,
+              3
+            ],
+            "top_3_ids": [
+              13,
+              5,
+              9
+            ],
+            "top_1_score": 0.704,
+            "p@1": 0.0,
+            "rr": 0.0
+          },
+          {
+            "query_media_id": 3,
+            "query_file": "barran-temple-03.webp",
+            "site_group": "site:1 (Barran Temple)",
+            "relevant_other_ids": [
+              1,
+              2
+            ],
+            "top_3_ids": [
+              5,
+              1,
+              6
+            ],
+            "top_1_score": 0.7033,
+            "p@1": 0.0,
+            "rr": 0.5
+          },
+          {
+            "query_media_id": 4,
+            "query_file": "shibam-panorama.webp",
+            "site_group": "site:4 (Shibam Hadhramaut)",
+            "relevant_other_ids": [
+              5,
+              6
+            ],
+            "top_3_ids": [
+              9,
+              6,
+              10
+            ],
+            "top_1_score": 0.7248,
+            "p@1": 0.0,
+            "rr": 0.5
+          },
+          {
+            "query_media_id": 5,
+            "query_file": "shibam-towers.webp",
+            "site_group": "site:4 (Shibam Hadhramaut)",
+            "relevant_other_ids": [
+              4,
+              6
+            ],
+            "top_3_ids": [
+              26,
+              6,
+              8
+            ],
+            "top_1_score": 0.8149,
+            "p@1": 0.0,
+            "rr": 0.5
+          },
+          {
+            "query_media_id": 6,
+            "query_file": "shibam-palms.webp",
+            "site_group": "site:4 (Shibam Hadhramaut)",
+            "relevant_other_ids": [
+              4,
+              5
+            ],
+            "top_3_ids": [
+              7,
+              8,
+              5
+            ],
+            "top_1_score": 0.8683,
+            "p@1": 0.0,
+            "rr": 0.3333
+          },
+          {
+            "query_media_id": 7,
+            "query_file": "sanaa-old-city.webp",
+            "site_group": "site:5 (Old City of Sana'a)",
+            "relevant_other_ids": [
+              8
+            ],
+            "top_3_ids": [
+              6,
+              8,
+              21
+            ],
+            "top_1_score": 0.8683,
+            "p@1": 0.0,
+            "rr": 0.5
+          },
+          {
+            "query_media_id": 8,
+            "query_file": "sanaa-facades.webp",
+            "site_group": "site:5 (Old City of Sana'a)",
+            "relevant_other_ids": [
+              7
+            ],
+            "top_3_ids": [
+              7,
+              13,
+              6
+            ],
+            "top_1_score": 0.8433,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 9,
+            "query_file": "socotra-dragonsblood.webp",
+            "site_group": "site:9 (Socotra Plateau)",
+            "relevant_other_ids": [
+              10
+            ],
+            "top_3_ids": [
+              4,
+              10,
+              8
+            ],
+            "top_1_score": 0.7248,
+            "p@1": 0.0,
+            "rr": 0.5
+          },
+          {
+            "query_media_id": 10,
+            "query_file": "socotra-frankincense.webp",
+            "site_group": "site:9 (Socotra Plateau)",
+            "relevant_other_ids": [
+              9
+            ],
+            "top_3_ids": [
+              13,
+              8,
+              5
+            ],
+            "top_1_score": 0.7586,
+            "p@1": 0.0,
+            "rr": 0.0
+          }
+        ]
+      },
+      "perturbation_robustness": {
+        "bright_plus_35": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.9243,
+          "min_self_cosine": 0.8137
+        },
+        "bright_minus_35": {
+          "top1_acc": 0.9231,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.8885,
+          "min_self_cosine": 0.771
+        },
+        "center_crop_75": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.9321,
+          "min_self_cosine": 0.7435
+        },
+        "jpeg_q30": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.9809,
+          "min_self_cosine": 0.8701
+        },
+        "blur_r2": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.9942,
+          "min_self_cosine": 0.969
+        },
+        "hflip": {
+          "top1_acc": 0.8846,
+          "top3_acc": 0.9231,
+          "mean_self_cosine": 0.8533,
+          "min_self_cosine": 0.0
+        },
+        "rotate_12": {
+          "top1_acc": 0.9615,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.7891,
+          "min_self_cosine": 0.5668
+        },
+        "grayscale": {
+          "top1_acc": 0.8462,
+          "top3_acc": 0.9615,
+          "mean_self_cosine": 0.7542,
+          "min_self_cosine": 0.0
+        }
+      },
+      "out_of_domain": {
+        "total": 6,
+        "rejected_honestly": 5,
+        "rejection_rate": 0.8333,
+        "details": [
+          {
+            "id": "OOD-SKY",
+            "kind": "synthetic",
+            "label": "Solid sky blue synthetic image",
+            "top_similarity": 0.1803,
+            "threshold": 0.66,
+            "rejected_honestly": true,
+            "leaked_top_media": null
+          },
+          {
+            "id": "OOD-NOISE",
+            "kind": "synthetic",
+            "label": "Pure random Gaussian noise",
+            "top_similarity": 0.7529,
+            "threshold": 0.66,
+            "rejected_honestly": false,
+            "leaked_top_media": 7
+          },
+          {
+            "id": "OOD-CHECKER",
+            "kind": "synthetic",
+            "label": "Black/white geometric checkerboard",
+            "top_similarity": 0.5519,
+            "threshold": 0.66,
+            "rejected_honestly": true,
+            "leaked_top_media": null
+          },
+          {
+            "id": "OOD-GRADIENT",
+            "kind": "synthetic",
+            "label": "Neon cyan-magenta smooth gradient",
+            "top_similarity": 0.3739,
+            "threshold": 0.66,
+            "rejected_honestly": true,
+            "leaked_top_media": null
+          },
+          {
+            "id": "OOD-GRAPHIC",
+            "kind": "synthetic",
+            "label": "Flat geometric UI icon (green circle)",
+            "top_similarity": 0.5771,
+            "threshold": 0.66,
+            "rejected_honestly": true,
+            "leaked_top_media": null
+          },
+          {
+            "id": "OOD-LOGO",
+            "kind": "graphic_logo",
+            "label": "MUSNAD vector-style brand logo (not a photograph)",
+            "top_similarity": 0.5576,
+            "threshold": 0.66,
+            "rejected_honestly": true,
+            "leaked_top_media": null
+          }
+        ]
+      },
+      "cosine_distributions": {
+        "same_image_perturbed_mean": 0.8896,
+        "same_image_perturbed_min": 0.0,
+        "same_site_cross_photo_mean": 0.7107,
+        "same_site_cross_photo_range": [
+          0.6297,
+          0.8433
+        ],
+        "unrelated_archive_mean": 0.5702,
+        "unrelated_archive_max": 0.8683,
+        "ood_max": 0.7529,
+        "ood_mean": 0.4989
+      }
+    },
+    "mobilenetv2_crop": {
+      "method": "mobilenetv2_crop",
+      "thresholds": {
+        "min": 0.48,
+        "strong": 0.68
+      },
+      "exact_self_retrieval_top1": 1.0,
+      "cross_photo_same_site_loo": {
+        "num_queries": 10,
+        "precision_at_1": 0.8,
+        "precision_at_3": 0.5333,
+        "recall_at_3": 1.0,
+        "mrr": 0.8667,
+        "details": [
+          {
+            "query_media_id": 1,
+            "query_file": "barran-temple-01.webp",
+            "site_group": "site:1 (Barran Temple)",
+            "relevant_other_ids": [
+              2,
+              3
+            ],
+            "top_3_ids": [
+              2,
+              3,
+              5
+            ],
+            "top_1_score": 0.8498,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 2,
+            "query_file": "barran-temple-02.webp",
+            "site_group": "site:1 (Barran Temple)",
+            "relevant_other_ids": [
+              1,
+              3
+            ],
+            "top_3_ids": [
+              1,
+              3,
+              5
+            ],
+            "top_1_score": 0.8498,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 3,
+            "query_file": "barran-temple-03.webp",
+            "site_group": "site:1 (Barran Temple)",
+            "relevant_other_ids": [
+              1,
+              2
+            ],
+            "top_3_ids": [
+              1,
+              2,
+              4
+            ],
+            "top_1_score": 0.8075,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 4,
+            "query_file": "shibam-panorama.webp",
+            "site_group": "site:4 (Shibam Hadhramaut)",
+            "relevant_other_ids": [
+              5,
+              6
+            ],
+            "top_3_ids": [
+              6,
+              5,
+              2
+            ],
+            "top_1_score": 0.79,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 5,
+            "query_file": "shibam-towers.webp",
+            "site_group": "site:4 (Shibam Hadhramaut)",
+            "relevant_other_ids": [
+              4,
+              6
+            ],
+            "top_3_ids": [
+              6,
+              2,
+              4
+            ],
+            "top_1_score": 0.8284,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 6,
+            "query_file": "shibam-palms.webp",
+            "site_group": "site:4 (Shibam Hadhramaut)",
+            "relevant_other_ids": [
+              4,
+              5
+            ],
+            "top_3_ids": [
+              5,
+              7,
+              4
+            ],
+            "top_1_score": 0.8284,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 7,
+            "query_file": "sanaa-old-city.webp",
+            "site_group": "site:5 (Old City of Sana'a)",
+            "relevant_other_ids": [
+              8
+            ],
+            "top_3_ids": [
+              6,
+              5,
+              8
+            ],
+            "top_1_score": 0.7932,
+            "p@1": 0.0,
+            "rr": 0.3333
+          },
+          {
+            "query_media_id": 8,
+            "query_file": "sanaa-facades.webp",
+            "site_group": "site:5 (Old City of Sana'a)",
+            "relevant_other_ids": [
+              7
+            ],
+            "top_3_ids": [
+              5,
+              6,
+              7
+            ],
+            "top_1_score": 0.6787,
+            "p@1": 0.0,
+            "rr": 0.3333
+          },
+          {
+            "query_media_id": 9,
+            "query_file": "socotra-dragonsblood.webp",
+            "site_group": "site:9 (Socotra Plateau)",
+            "relevant_other_ids": [
+              10
+            ],
+            "top_3_ids": [
+              10,
+              4,
+              6
+            ],
+            "top_1_score": 0.6927,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 10,
+            "query_file": "socotra-frankincense.webp",
+            "site_group": "site:9 (Socotra Plateau)",
+            "relevant_other_ids": [
+              9
+            ],
+            "top_3_ids": [
+              9,
+              2,
+              6
+            ],
+            "top_1_score": 0.6927,
+            "p@1": 1.0,
+            "rr": 1.0
+          }
+        ]
+      },
+      "perturbation_robustness": {
+        "bright_plus_35": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.9675,
+          "min_self_cosine": 0.8266
+        },
+        "bright_minus_35": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.9771,
+          "min_self_cosine": 0.9395
+        },
+        "center_crop_75": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.908,
+          "min_self_cosine": 0.8063
+        },
+        "jpeg_q30": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.9845,
+          "min_self_cosine": 0.9296
+        },
+        "blur_r2": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.935,
+          "min_self_cosine": 0.7864
+        },
+        "hflip": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.9729,
+          "min_self_cosine": 0.9606
+        },
+        "rotate_12": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.855,
+          "min_self_cosine": 0.7305
+        },
+        "grayscale": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.8965,
+          "min_self_cosine": 0.7695
+        }
+      },
+      "out_of_domain": {
+        "total": 6,
+        "rejected_honestly": 5,
+        "rejection_rate": 0.8333,
+        "details": [
+          {
+            "id": "OOD-SKY",
+            "kind": "synthetic",
+            "label": "Solid sky blue synthetic image",
+            "top_similarity": 0.3964,
+            "threshold": 0.48,
+            "rejected_honestly": true,
+            "leaked_top_media": null
+          },
+          {
+            "id": "OOD-NOISE",
+            "kind": "synthetic",
+            "label": "Pure random Gaussian noise",
+            "top_similarity": 0.4639,
+            "threshold": 0.48,
+            "rejected_honestly": true,
+            "leaked_top_media": null
+          },
+          {
+            "id": "OOD-CHECKER",
+            "kind": "synthetic",
+            "label": "Black/white geometric checkerboard",
+            "top_similarity": 0.4356,
+            "threshold": 0.48,
+            "rejected_honestly": true,
+            "leaked_top_media": null
+          },
+          {
+            "id": "OOD-GRADIENT",
+            "kind": "synthetic",
+            "label": "Neon cyan-magenta smooth gradient",
+            "top_similarity": 0.4137,
+            "threshold": 0.48,
+            "rejected_honestly": true,
+            "leaked_top_media": null
+          },
+          {
+            "id": "OOD-GRAPHIC",
+            "kind": "synthetic",
+            "label": "Flat geometric UI icon (green circle)",
+            "top_similarity": 0.4574,
+            "threshold": 0.48,
+            "rejected_honestly": true,
+            "leaked_top_media": null
+          },
+          {
+            "id": "OOD-LOGO",
+            "kind": "graphic_logo",
+            "label": "MUSNAD vector-style brand logo (not a photograph)",
+            "top_similarity": 0.5257,
+            "threshold": 0.48,
+            "rejected_honestly": false,
+            "leaked_top_media": 3
+          }
+        ]
+      },
+      "cosine_distributions": {
+        "same_image_perturbed_mean": 0.9371,
+        "same_image_perturbed_min": 0.7305,
+        "same_site_cross_photo_mean": 0.771,
+        "same_site_cross_photo_range": [
+          0.6776,
+          0.8498
+        ],
+        "unrelated_archive_mean": 0.5223,
+        "unrelated_archive_max": 0.7932,
+        "ood_max": 0.5257,
+        "ood_mean": 0.4488
+      }
+    },
+    "mobilenetv2_pad": {
+      "method": "mobilenetv2_pad",
+      "thresholds": {
+        "min": 0.48,
+        "strong": 0.68
+      },
+      "exact_self_retrieval_top1": 1.0,
+      "cross_photo_same_site_loo": {
+        "num_queries": 10,
+        "precision_at_1": 0.8,
+        "precision_at_3": 0.5333,
+        "recall_at_3": 1.0,
+        "mrr": 0.9,
+        "details": [
+          {
+            "query_media_id": 1,
+            "query_file": "barran-temple-01.webp",
+            "site_group": "site:1 (Barran Temple)",
+            "relevant_other_ids": [
+              2,
+              3
+            ],
+            "top_3_ids": [
+              2,
+              3,
+              6
+            ],
+            "top_1_score": 0.8871,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 2,
+            "query_file": "barran-temple-02.webp",
+            "site_group": "site:1 (Barran Temple)",
+            "relevant_other_ids": [
+              1,
+              3
+            ],
+            "top_3_ids": [
+              1,
+              3,
+              6
+            ],
+            "top_1_score": 0.8871,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 3,
+            "query_file": "barran-temple-03.webp",
+            "site_group": "site:1 (Barran Temple)",
+            "relevant_other_ids": [
+              1,
+              2
+            ],
+            "top_3_ids": [
+              2,
+              1,
+              6
+            ],
+            "top_1_score": 0.8428,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 4,
+            "query_file": "shibam-panorama.webp",
+            "site_group": "site:4 (Shibam Hadhramaut)",
+            "relevant_other_ids": [
+              5,
+              6
+            ],
+            "top_3_ids": [
+              6,
+              9,
+              5
+            ],
+            "top_1_score": 0.7834,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 5,
+            "query_file": "shibam-towers.webp",
+            "site_group": "site:4 (Shibam Hadhramaut)",
+            "relevant_other_ids": [
+              4,
+              6
+            ],
+            "top_3_ids": [
+              6,
+              7,
+              4
+            ],
+            "top_1_score": 0.8334,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 6,
+            "query_file": "shibam-palms.webp",
+            "site_group": "site:4 (Shibam Hadhramaut)",
+            "relevant_other_ids": [
+              4,
+              5
+            ],
+            "top_3_ids": [
+              5,
+              7,
+              4
+            ],
+            "top_1_score": 0.8334,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 7,
+            "query_file": "sanaa-old-city.webp",
+            "site_group": "site:5 (Old City of Sana'a)",
+            "relevant_other_ids": [
+              8
+            ],
+            "top_3_ids": [
+              6,
+              8,
+              5
+            ],
+            "top_1_score": 0.7987,
+            "p@1": 0.0,
+            "rr": 0.5
+          },
+          {
+            "query_media_id": 8,
+            "query_file": "sanaa-facades.webp",
+            "site_group": "site:5 (Old City of Sana'a)",
+            "relevant_other_ids": [
+              7
+            ],
+            "top_3_ids": [
+              7,
+              6,
+              5
+            ],
+            "top_1_score": 0.7708,
+            "p@1": 1.0,
+            "rr": 1.0
+          },
+          {
+            "query_media_id": 9,
+            "query_file": "socotra-dragonsblood.webp",
+            "site_group": "site:9 (Socotra Plateau)",
+            "relevant_other_ids": [
+              10
+            ],
+            "top_3_ids": [
+              4,
+              10,
+              6
+            ],
+            "top_1_score": 0.74,
+            "p@1": 0.0,
+            "rr": 0.5
+          },
+          {
+            "query_media_id": 10,
+            "query_file": "socotra-frankincense.webp",
+            "site_group": "site:9 (Socotra Plateau)",
+            "relevant_other_ids": [
+              9
+            ],
+            "top_3_ids": [
+              9,
+              4,
+              3
+            ],
+            "top_1_score": 0.7354,
+            "p@1": 1.0,
+            "rr": 1.0
+          }
+        ]
+      },
+      "perturbation_robustness": {
+        "bright_plus_35": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.9769,
+          "min_self_cosine": 0.9281
+        },
+        "bright_minus_35": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.9782,
+          "min_self_cosine": 0.9512
+        },
+        "center_crop_75": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.9195,
+          "min_self_cosine": 0.8378
+        },
+        "jpeg_q30": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.9928,
+          "min_self_cosine": 0.975
+        },
+        "blur_r2": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.9735,
+          "min_self_cosine": 0.9093
+        },
+        "hflip": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.9742,
+          "min_self_cosine": 0.959
+        },
+        "rotate_12": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.8355,
+          "min_self_cosine": 0.6638
+        },
+        "grayscale": {
+          "top1_acc": 1.0,
+          "top3_acc": 1.0,
+          "mean_self_cosine": 0.8955,
+          "min_self_cosine": 0.8033
+        }
+      },
+      "out_of_domain": {
+        "total": 6,
+        "rejected_honestly": 0,
+        "rejection_rate": 0.0,
+        "details": [
+          {
+            "id": "OOD-SKY",
+            "kind": "synthetic",
+            "label": "Solid sky blue synthetic image",
+            "top_similarity": 0.4967,
+            "threshold": 0.48,
+            "rejected_honestly": false,
+            "leaked_top_media": 3
+          },
+          {
+            "id": "OOD-NOISE",
+            "kind": "synthetic",
+            "label": "Pure random Gaussian noise",
+            "top_similarity": 0.6107,
+            "threshold": 0.48,
+            "rejected_honestly": false,
+            "leaked_top_media": 12
+          },
+          {
+            "id": "OOD-CHECKER",
+            "kind": "synthetic",
+            "label": "Black/white geometric checkerboard",
+            "top_similarity": 0.5065,
+            "threshold": 0.48,
+            "rejected_honestly": false,
+            "leaked_top_media": 12
+          },
+          {
+            "id": "OOD-GRADIENT",
+            "kind": "synthetic",
+            "label": "Neon cyan-magenta smooth gradient",
+            "top_similarity": 0.485,
+            "threshold": 0.48,
+            "rejected_honestly": false,
+            "leaked_top_media": 3
+          },
+          {
+            "id": "OOD-GRAPHIC",
+            "kind": "synthetic",
+            "label": "Flat geometric UI icon (green circle)",
+            "top_similarity": 0.4834,
+            "threshold": 0.48,
+            "rejected_honestly": false,
+            "leaked_top_media": 14
+          },
+          {
+            "id": "OOD-LOGO",
+            "kind": "graphic_logo",
+            "label": "MUSNAD vector-style brand logo (not a photograph)",
+            "top_similarity": 0.529,
+            "threshold": 0.48,
+            "rejected_honestly": false,
+            "leaked_top_media": 23
+          }
+        ]
+      },
+      "cosine_distributions": {
+        "same_image_perturbed_mean": 0.9433,
+        "same_image_perturbed_min": 0.6638,
+        "same_site_cross_photo_mean": 0.8035,
+        "same_site_cross_photo_range": [
+          0.7354,
+          0.8871
+        ],
+        "unrelated_archive_mean": 0.5582,
+        "unrelated_archive_max": 0.7987,
+        "ood_max": 0.6107,
+        "ood_mean": 0.5185
+      }
+    }
+  }
+}
